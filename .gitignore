@@ -3,3 +3,14 @@
 __pycache__/
 # Generated, rebuildable with `comix gen` / `comix export`
 stories/*/output/
+
+# Nested clone of the GitHub repo, not part of the project
+/Komix/
+
+# Secrets: never commit tokens or credentials (the Instagram token lives in %LOCALAPPDATA%\Comix, outside the repo)
+.env
+.env.*
+*.bin
+*token*
+*secret*
+credentials*.json
