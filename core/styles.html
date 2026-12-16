@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<!-- Made by `comix styles`. Do not edit: change core/presets, core/fonts/fonts.toml, core/layouts.toml or core/samples, then run it again.
+     Agents: pick one look and one lettering set by their descriptions, and put their names in the story's settings.toml:
+     presets = ["look-...", "letters-..."]   ("house" means leave it out). The owner's choice comes first. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comix styles</title>
+<style>
+@font-face{font-family:"BalsamiqSans-Bold";src:url("fonts/BalsamiqSans-Bold.ttf");font-display:swap}
+@font-face{font-family:"ComicNeue-Bold";src:url("fonts/ComicNeue-Bold.ttf");font-display:swap}
+@font-face{font-family:"Kalam-Bold";src:url("fonts/Kalam-Bold.ttf");font-display:swap}
+@font-face{font-family:"CaveatBrush-Regular";src:url("fonts/CaveatBrush-Regular.ttf");font-display:swap}
+@font-face{font-family:"PatrickHand-Regular";src:url("fonts/PatrickHand-Regular.ttf");font-display:swap}
+@font-face{font-family:"WalterTurncoat-Regular";src:url("fonts/WalterTurncoat-Regular.ttf");font-display:swap}
+@font-face{font-family:"AlegreyaSans-Bold";src:url("fonts/AlegreyaSans-Bold.ttf");font-display:swap}
+@font-face{font-family:"CourierPrime-Bold";src:url("fonts/CourierPrime-Bold.ttf");font-display:swap}
+@font-face{font-family:"SpecialElite-Regular";src:url("fonts/SpecialElite-Regular.ttf");font-display:swap}
+@font-face{font-family:"IMFeENsc28P";src:url("fonts/IMFeENsc28P.ttf");font-display:swap}
+@font-face{font-family:"ShareTechMono-Regular";src:url("fonts/ShareTechMono-Regular.ttf");font-display:swap}
+@font-face{font-family:"Bangers-Regular";src:url("fonts/Bangers-Regular.ttf");font-display:swap}
+@font-face{font-family:"Anton-Regular";src:url("fonts/Anton-Regular.ttf");font-display:swap}
+@font-face{font-family:"LuckiestGuy-Regular";src:url("fonts/LuckiestGuy-Regular.ttf");font-display:swap}
+@font-face{font-family:"BowlbyOne-Regular";src:url("fonts/BowlbyOne-Regular.ttf");font-display:swap}
+@font-face{font-family:"Knewave-Regular";src:url("fonts/Knewave-Regular.ttf");font-display:swap}
+@font-face{font-family:"PermanentMarker-Regular";src:url("fonts/PermanentMarker-Regular.ttf");font-display:swap}
+@font-face{font-family:"RubikWetPaint-Regular";src:url("fonts/RubikWetPaint-Regular.ttf");font-display:swap}
+@font-face{font-family:"RockSalt-Regular";src:url("fonts/RockSalt-Regular.ttf");font-display:swap}
+@font-face{font-family:"SedgwickAveDisplay-Regular";src:url("fonts/SedgwickAveDisplay-Regular.ttf");font-display:swap}
+@font-face{font-family:"CinzelDecorative-Black";src:url("fonts/CinzelDecorative-Black.ttf");font-display:swap}
+@font-face{font-family:"BebasNeue-Regular";src:url("fonts/BebasNeue-Regular.ttf");font-display:swap}
+@font-face{font-family:"Limelight-Regular";src:url("fonts/Limelight-Regular.ttf");font-display:swap}
+@font-face{font-family:"PlayfairDisplaySC-Black";src:url("fonts/PlayfairDisplaySC-Black.ttf");font-display:swap}
+@font-face{font-family:"AbrilFatface-Regular";src:url("fonts/AbrilFatface-Regular.ttf");font-display:swap}
+@font-face{font-family:"Creepster-Regular";src:url("fonts/Creepster-Regular.ttf");font-display:swap}
+@font-face{font-family:"Rye-Regular";src:url("fonts/Rye-Regular.ttf");font-display:swap}
+@font-face{font-family:"PirataOne-Regular";src:url("fonts/PirataOne-Regular.ttf");font-display:swap}
+@font-face{font-family:"BlackOpsOne-Regular";src:url("fonts/BlackOpsOne-Regular.ttf");font-display:swap}
+@font-face{font-family:"Staatliches-Regular";src:url("fonts/Staatliches-Regular.ttf");font-display:swap}
+@font-face{font-family:"BalsamiqSans-BoldItalic";src:url("fonts/BalsamiqSans-BoldItalic.ttf");font-display:swap}
+@font-face{font-family:"ComicNeue-BoldItalic";src:url("fonts/ComicNeue-BoldItalic.ttf");font-display:swap}
+@font-face{font-family:"AlegreyaSans-BoldItalic";src:url("fonts/AlegreyaSans-BoldItalic.ttf");font-display:swap}
+@font-face{font-family:"CourierPrime-BoldItalic";src:url("fonts/CourierPrime-BoldItalic.ttf");font-display:swap}
+:root{--paper:#f3f6f8;--card:#fff;--ink:#12181d;--soft:#51606b;--line:#c9d6df;--blue:#0a67a8;--wash:#dcecf7;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,"Segoe UI",sans-serif}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;max-width:1440px;margin:0 auto;padding:0 32px 80px}
+header{padding:40px 0 8px}
+h1,h2,h3,.look b,.set b,article b{font-family:"AlegreyaSans-Bold",system-ui,sans-serif;font-weight:400}
+h1{font-size:44px;line-height:1.05;margin:0 0 8px}
+h2{font-size:30px;margin:56px 0 4px;scroll-margin-top:16px}
+h3{font-size:21px;margin:32px 0 4px}
+p{margin:0 0 16px;max-width:65ch}
+h2+p{color:var(--soft)}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+a{color:var(--blue)}
+small{color:var(--soft);font-size:14px}
+code,pre{font:13px/1.5 Consolas,ui-monospace,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);padding:8px 10px;margin:8px 0;border-radius:4px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.look,.set{position:relative;background:var(--card);border:1px solid var(--line);border-radius:6px;cursor:pointer;overflow:hidden;display:flex;flex-direction:column}
+.look:has(:checked),.set:has(:checked){border-color:var(--blue);box-shadow:0 0 0 2px var(--blue);background:var(--wash)}
+.look:has(:focus-visible),.set:has(:focus-visible){outline:3px solid var(--ink);outline-offset:3px}
+input[type=radio]{position:absolute;top:12px;left:12px;width:20px;height:20px;accent-color:var(--blue);margin:0}
+.look img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.body small{margin-top:auto;padding-top:6px}
+.look b,.set b,article b{font-size:20px;line-height:1.2}
+.sets{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.set{padding:12px 14px 16px 44px;gap:4px}
+.demo{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:10px}
+.demo .t{flex-basis:100%}
+.demo i{font-style:normal;line-height:1.15}
+.demo .t{font-size:32px}.demo .c{font-size:17px;background:#f6e7bd;border:2px solid #000;padding:4px 7px}
+.demo .s{font-size:19px}.demo .x{font-size:30px;color:#f2c230;-webkit-text-stroke:5px #000;paint-order:stroke fill}
+.fonts{list-style:none;margin:0;padding:0}
+.fonts li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.try{font-size:30px;line-height:1.25;margin:0;max-width:none;overflow-wrap:anywhere}
+.fonts div{display:flex;flex-direction:column}
+.fonts span{color:var(--soft)}
+article{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+article pre{width:100%}
+article button{margin-top:auto}
+article img{width:100%;height:auto;margin-bottom:8px}
+.kinds{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.page{width:104px;aspect-ratio:4/5;background:#fff;border:1px solid var(--line);padding:5px;display:flex;flex-direction:column;gap:3px;margin-bottom:8px}
+.page.bleed{padding:0}
+.page div{display:flex;gap:3px;min-height:0}
+.page i{flex:1;background:#9fcbe6;border:1.5px solid var(--ink)}
+input[type=text],select{font:inherit;width:100%;padding:8px 10px;border:1px solid #8497a3;border-radius:4px;background:#fff;color:var(--ink)}
+button{font:inherit;padding:8px 14px;border:1px solid var(--blue);border-radius:4px;background:#fff;color:var(--blue);cursor:pointer}
+button.main{background:var(--blue);color:#fff;width:100%}
+button:hover{background:var(--wash)}button.main:hover{background:#084f82}
+:is(button,select,input[type=text],a,summary):focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+aside{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:24px 4px}
+.mock{position:relative;container-type:inline-size;aspect-ratio:4/5;background:#fff;border:1px solid var(--line);padding:3.7%;overflow:hidden}
+.mock img{width:100%;height:100%;object-fit:cover;border:2px solid #000;display:block}
+.mock i{position:absolute;font-style:normal;line-height:1.1;color:#000}
+#m-title{top:7%;left:6%;right:6%;text-align:center;font-size:12cqw;color:#f2c230;-webkit-text-stroke:1.8cqw #000;paint-order:stroke fill}
+#m-cap{left:7%;bottom:27%;max-width:50%;font-size:4.4cqw;background:#f6e7bd;border:2px solid #000;padding:1.6cqw 2cqw}
+#m-say{right:7%;bottom:7%;font-size:5cqw;background:#fff;border:2px solid #000;border-radius:50%;padding:3.6cqw 5.5cqw;text-align:center}
+#m-sfx{left:8%;bottom:8%;font-size:11cqw;color:#f2c230;-webkit-text-stroke:1.8cqw #000;paint-order:stroke fill;transform:rotate(-8deg)}
+.mix{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.mix label{font-size:14px}
+summary{cursor:pointer;margin-top:12px;color:var(--blue)}
+#said{min-height:24px;margin:6px 0 0;color:var(--soft);font-size:14px}
+@media(max-width:960px){.wrap{grid-template-columns:minmax(0,1fr);padding:0 16px 48px;gap:0}aside{position:static;max-height:none;border-top:2px solid var(--ink);margin-top:48px}.mock{max-width:360px}.fonts li{grid-template-columns:1fr;gap:4px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<main>
+<header><h1>Comix styles</h1>
+<p>Choose a look and a lettering set. Copy your choice, then paste it to Claude with your story idea.</p>
+<nav aria-label="Sections"><a href="#looks">Looks</a><a href="#lettering">Lettering sets</a><a href="#fonts">Fonts</a><a href="#layouts">Page layouts</a><a href="#text">Balloons and text</a><a href="#choice">Your choice</a></nav></header>
+
+<h2 id="looks">Looks</h2>
+<p>How the pictures are drawn. Samples from style makers show the style, not our characters, so results will differ.</p>
+<div class="grid">
+<label class="look"><input type="radio" name="look" value="house">
+<img src="samples/house.jpg" alt="Sample of house" width="640" height="800" loading="lazy">
+<span class="body"><b>house</b><span>Krea 2: the house style. Inked, earthy, heavy shadows. Used when no look is chosen.</span>
+<small>Panel from Tidebound. Proven in a comic.</small></span></label>
+<label class="look"><input type="radio" name="look" value="look-pop">
+<img src="samples/look-pop.jpg" alt="Sample of look-pop" width="640" height="800" loading="lazy">
+<span class="body"><b>look-pop</b><span>Krea 2: loud pop comic. Flat saturated colours, thick ink, solid black. The Truce&#x27;s look.</span>
+<small>Panel from The Truce. Proven in a comic.</small></span></label>
+<label class="look"><input type="radio" name="look" value="look-storybook">
+<img src="samples/look-storybook.jpg" alt="Sample of look-storybook" width="640" height="800" loading="lazy">
+<span class="body"><b>look-storybook</b><span>Krea 2: inked storybook for animal characters. Funny or tender. See You in Spring&#x27;s look.</span>
+<small>Panel from See You in Spring. Proven in a comic.</small></span></label>
+<label class="look"><input type="radio" name="look" value="look-daylight">
+<img src="samples/look-daylight.jpg" alt="Sample of look-daylight" width="640" height="800" loading="lazy">
+<span class="body"><b>look-daylight</b><span>Krea 2: loose, bright painted daylight.</span>
+<small>Style maker&#x27;s sample. Not tested here yet.</small></span></label>
+<label class="look"><input type="radio" name="look" value="look-ember">
+<img src="samples/look-ember.jpg" alt="Sample of look-ember" width="640" height="800" loading="lazy">
+<span class="body"><b>look-ember</b><span>Krea 2: modern graphic novel with strong low sunlight.</span>
+<small>Style maker&#x27;s sample. Not tested here yet.</small></span></label>
+<label class="look"><input type="radio" name="look" value="look-fantasy">
+<img src="samples/look-fantasy.jpg" alt="Sample of look-fantasy" width="640" height="800" loading="lazy">
+<span class="body"><b>look-fantasy</b><span>Krea 2: inked fantasy comic in teal and orange.</span>
+<small>Style maker&#x27;s sample. Not tested here yet.</small></span></label>
+<label class="look"><input type="radio" name="look" value="look-film">
+<img src="samples/look-film.jpg" alt="Sample of look-film" width="640" height="800" loading="lazy">
+<span class="body"><b>look-film</b><span>Krea 2: closest to live action. Dark fantasy film still.</span>
+<small>Style maker&#x27;s sample. Not tested here yet.</small></span></label>
+<label class="look"><input type="radio" name="look" value="look-gloom">
+<img src="samples/look-gloom.jpg" alt="Sample of look-gloom" width="640" height="800" loading="lazy">
+<span class="body"><b>look-gloom</b><span>Krea 2: muted, misty storybook for adults.</span>
+<small>Style maker&#x27;s sample. Not tested here yet.</small></span></label>
+<label class="look"><input type="radio" name="look" value="look-klein">
+<img src="samples/look-klein.jpg" alt="Sample of look-klein" width="640" height="800" loading="lazy">
+<span class="body"><b>look-klein</b><span>FLUX.2 Klein 4B instead of Krea 2. Apache 2.0 licence. The fastest: good for drafts.</span>
+<small>Model maker&#x27;s samples, many styles. Not tested here yet.</small></span></label>
+<label class="look"><input type="radio" name="look" value="look-noir">
+<img src="samples/look-noir.jpg" alt="Sample of look-noir" width="640" height="800" loading="lazy">
+<span class="body"><b>look-noir</b><span>Krea 2: pulp crime paperback. Night, rain, hard shadows.</span>
+<small>Style maker&#x27;s sample. Not tested here yet.</small></span></label>
+<label class="look"><input type="radio" name="look" value="look-oil">
+<img src="samples/look-oil.jpg" alt="Sample of look-oil" width="640" height="800" loading="lazy">
+<span class="body"><b>look-oil</b><span>Krea 2: classical oil painting. Rich, warm, timeless.</span>
+<small>Style maker&#x27;s sample. Not tested here yet.</small></span></label>
+<label class="look"><input type="radio" name="look" value="look-retro">
+<img src="samples/look-retro.jpg" alt="Sample of look-retro" width="640" height="800" loading="lazy">
+<span class="body"><b>look-retro</b><span>Krea 2: mid-century paperback illustration. Warm and nostalgic.</span>
+<small>Style maker&#x27;s sample. Not tested here yet.</small></span></label>
+<label class="look"><input type="radio" name="look" value="look-zimage">
+<img src="samples/look-zimage.jpg" alt="Sample of look-zimage" width="640" height="800" loading="lazy">
+<span class="body"><b>look-zimage</b><span>Z-Image Turbo instead of Krea 2. Apache 2.0 licence.</span>
+<small>Model maker&#x27;s samples, mostly photos. Not tested here yet.</small></span></label>
+</div>
+
+<h2 id="lettering">Lettering sets</h2>
+<p>Fonts that work together for titles, captions, speech and sound effects.</p>
+<div class="grid sets">
+<label class="set"><input type="radio" name="letters" value="house"><b>house</b><span>The house lettering. Used when no set is chosen.</span>
+<span class="demo"><i style="font-family:'CinzelDecorative-Black'" class="t">Nightfall</i><i class="c" style="font-family:'ComicNeue-Bold'">It was raining.</i>
+<i class="s" style="font-family:'ComicNeue-Bold'">WHO&rsquo;S THERE?</i><i class="x" style="font-family:'Bangers-Regular'">KRASH!</i></span></label>
+<label class="set"><input type="radio" name="letters" value="letters-adventure"><b>letters-adventure</b><span>Westerns, pirates and quests: lively slanted speech.</span>
+<span class="demo"><i style="font-family:'Rye-Regular'" class="t">Nightfall</i><i class="c" style="font-family:'AlegreyaSans-Bold'">It was raining.</i>
+<i class="s" style="font-family:'Kalam-Bold'">WHO&rsquo;S THERE?</i><i class="x" style="font-family:'LuckiestGuy-Regular'">KRASH!</i></span></label>
+<label class="set"><input type="radio" name="letters" value="letters-classic"><b>letters-classic</b><span>Literary and period stories: serif titles, old-print captions.</span>
+<span class="demo"><i style="font-family:'PlayfairDisplaySC-Black'" class="t">Nightfall</i><i class="c" style="font-family:'IMFeENsc28P'">It was raining.</i>
+<i class="s" style="font-family:'BalsamiqSans-Bold'">WHO&rsquo;S THERE?</i><i class="x" style="font-family:'Knewave-Regular'">KRASH!</i></span></label>
+<label class="set"><input type="radio" name="letters" value="letters-clean"><b>letters-clean</b><span>Modern graphic novel: clear hand lettering, plain captions. Suits semi-realistic art.</span>
+<span class="demo"><i style="font-family:'BebasNeue-Regular'" class="t">Nightfall</i><i class="c" style="font-family:'AlegreyaSans-Bold'">It was raining.</i>
+<i class="s" style="font-family:'BalsamiqSans-Bold'">WHO&rsquo;S THERE?</i><i class="x" style="font-family:'Anton-Regular'">KRASH!</i></span></label>
+<label class="set"><input type="radio" name="letters" value="letters-horror"><b>letters-horror</b><span>Horror: rough brush speech, dripping effects.</span>
+<span class="demo"><i style="font-family:'Creepster-Regular'" class="t">Nightfall</i><i class="c" style="font-family:'SpecialElite-Regular'">It was raining.</i>
+<i class="s" style="font-family:'CaveatBrush-Regular'">WHO&rsquo;S THERE?</i><i class="x" style="font-family:'RubikWetPaint-Regular'">KRASH!</i></span></label>
+<label class="set"><input type="radio" name="letters" value="letters-noir"><b>letters-noir</b><span>Crime and mystery: typewriter captions.</span>
+<span class="demo"><i style="font-family:'Limelight-Regular'" class="t">Nightfall</i><i class="c" style="font-family:'CourierPrime-Bold'">It was raining.</i>
+<i class="s" style="font-family:'BalsamiqSans-Bold'">WHO&rsquo;S THERE?</i><i class="x" style="font-family:'PermanentMarker-Regular'">KRASH!</i></span></label>
+<label class="set"><input type="radio" name="letters" value="letters-scifi"><b>letters-scifi</b><span>Science fiction: terminal captions, stencil titles.</span>
+<span class="demo"><i style="font-family:'BlackOpsOne-Regular'" class="t">Nightfall</i><i class="c" style="font-family:'ShareTechMono-Regular'">It was raining.</i>
+<i class="s" style="font-family:'BalsamiqSans-Bold'">WHO&rsquo;S THERE?</i><i class="x" style="font-family:'BowlbyOne-Regular'">KRASH!</i></span></label>
+</div>
+
+<h2 id="fonts">Fonts</h2>
+<p>Every font, grouped by what it suits. To swap one into your set, use "Change single fonts" under your choice.</p>
+<label for="words">Try your own words</label><input type="text" id="words" maxlength="80" placeholder="Type a line from your story">
+<h3>Speech</h3><ul class="fonts"><li><p class="try" data-default="You said nobody lived here." style="font-family:'BalsamiqSans-Bold'">You said nobody lived here.</p>
+<div><code>BalsamiqSans-Bold.ttf</code><span>Clear modern comic lettering. Has an italic.</span></div></li><li><p class="try" data-default="You said nobody lived here." style="font-family:'ComicNeue-Bold'">You said nobody lived here.</p>
+<div><code>ComicNeue-Bold.ttf</code><span>The house font: friendly and tidy. Has an italic.</span></div></li><li><p class="try" data-default="You said nobody lived here." style="font-family:'Kalam-Bold'">You said nobody lived here.</p>
+<div><code>Kalam-Bold.ttf</code><span>Lively slanted pen. Adventurers, quick talkers.</span></div></li><li><p class="try" data-default="You said nobody lived here." style="font-family:'CaveatBrush-Regular'">You said nobody lived here.</p>
+<div><code>CaveatBrush-Regular.ttf</code><span>Rough brush. Monsters, whispers, unease.</span></div></li><li><p class="try" data-default="You said nobody lived here." style="font-family:'PatrickHand-Regular'">You said nobody lived here.</p>
+<div><code>PatrickHand-Regular.ttf</code><span>Neat thin handwriting. Letters, notes, children.</span></div></li><li><p class="try" data-default="You said nobody lived here." style="font-family:'WalterTurncoat-Regular'">You said nobody lived here.</p>
+<div><code>WalterTurncoat-Regular.ttf</code><span>Wobbly thin caps. Old or eccentric voices.</span></div></li></ul>
+<h3>Captions</h3><ul class="fonts"><li><p class="try" data-default="It was raining the night she came back." style="font-family:'AlegreyaSans-Bold'">It was raining the night she came back.</p>
+<div><code>AlegreyaSans-Bold.ttf</code><span>Plain and very readable. Has an italic.</span></div></li><li><p class="try" data-default="It was raining the night she came back." style="font-family:'CourierPrime-Bold'">It was raining the night she came back.</p>
+<div><code>CourierPrime-Bold.ttf</code><span>Clean typewriter. Case files, reports. Has an italic.</span></div></li><li><p class="try" data-default="It was raining the night she came back." style="font-family:'SpecialElite-Regular'">It was raining the night she came back.</p>
+<div><code>SpecialElite-Regular.ttf</code><span>Worn typewriter. Old secrets.</span></div></li><li><p class="try" data-default="It was raining the night she came back." style="font-family:'IMFeENsc28P'">It was raining the night she came back.</p>
+<div><code>IMFeENsc28P.ttf</code><span>Old printed book in small capitals. History, fables.</span></div></li><li><p class="try" data-default="It was raining the night she came back." style="font-family:'ShareTechMono-Regular'">It was raining the night she came back.</p>
+<div><code>ShareTechMono-Regular.ttf</code><span>Computer terminal. Robots, ships, AI voices.</span></div></li></ul>
+<h3>Sound effects</h3><ul class="fonts"><li><p class="try" data-default="KRAKOOM!" style="font-family:'Bangers-Regular'">KRAKOOM!</p>
+<div><code>Bangers-Regular.ttf</code><span>Classic comic-book boom. The house font.</span></div></li><li><p class="try" data-default="KRAKOOM!" style="font-family:'Anton-Regular'">KRAKOOM!</p>
+<div><code>Anton-Regular.ttf</code><span>Tall and heavy. Impacts in serious stories.</span></div></li><li><p class="try" data-default="KRAKOOM!" style="font-family:'LuckiestGuy-Regular'">KRAKOOM!</p>
+<div><code>LuckiestGuy-Regular.ttf</code><span>Chunky and playful.</span></div></li><li><p class="try" data-default="KRAKOOM!" style="font-family:'BowlbyOne-Regular'">KRAKOOM!</p>
+<div><code>BowlbyOne-Regular.ttf</code><span>Wide and massive. Machines, explosions.</span></div></li><li><p class="try" data-default="KRAKOOM!" style="font-family:'Knewave-Regular'">KRAKOOM!</p>
+<div><code>Knewave-Regular.ttf</code><span>Fast wet brush. Waves, swipes, wind.</span></div></li><li><p class="try" data-default="KRAKOOM!" style="font-family:'PermanentMarker-Regular'">KRAKOOM!</p>
+<div><code>PermanentMarker-Regular.ttf</code><span>Scrawled marker. Grit, graffiti.</span></div></li><li><p class="try" data-default="KRAKOOM!" style="font-family:'RubikWetPaint-Regular'">KRAKOOM!</p>
+<div><code>RubikWetPaint-Regular.ttf</code><span>Dripping. Slime and blood.</span></div></li><li><p class="try" data-default="KRAKOOM!" style="font-family:'RockSalt-Regular'">KRAKOOM!</p>
+<div><code>RockSalt-Regular.ttf</code><span>Scratchy scrawl. Scrapes, shivers, frantic notes.</span></div></li><li><p class="try" data-default="KRAKOOM!" style="font-family:'SedgwickAveDisplay-Regular'">KRAKOOM!</p>
+<div><code>SedgwickAveDisplay-Regular.ttf</code><span>Street tag. Skids, city noise.</span></div></li></ul>
+<h3>Titles</h3><ul class="fonts"><li><p class="try" data-default="The Last Lighthouse" style="font-family:'CinzelDecorative-Black'">The Last Lighthouse</p>
+<div><code>CinzelDecorative-Black.ttf</code><span>Ornate Roman capitals. Myth, fantasy. The house font.</span></div></li><li><p class="try" data-default="The Last Lighthouse" style="font-family:'BebasNeue-Regular'">The Last Lighthouse</p>
+<div><code>BebasNeue-Regular.ttf</code><span>Film-poster capitals. Modern drama.</span></div></li><li><p class="try" data-default="The Last Lighthouse" style="font-family:'Limelight-Regular'">The Last Lighthouse</p>
+<div><code>Limelight-Regular.ttf</code><span>Art deco. Noir, theatre, the 1920s.</span></div></li><li><p class="try" data-default="The Last Lighthouse" style="font-family:'PlayfairDisplaySC-Black'">The Last Lighthouse</p>
+<div><code>PlayfairDisplaySC-Black.ttf</code><span>Elegant book serif. Literary, romance.</span></div></li><li><p class="try" data-default="The Last Lighthouse" style="font-family:'AbrilFatface-Regular'">The Last Lighthouse</p>
+<div><code>AbrilFatface-Regular.ttf</code><span>Bold magazine serif. Stylish drama.</span></div></li><li><p class="try" data-default="The Last Lighthouse" style="font-family:'Creepster-Regular'">The Last Lighthouse</p>
+<div><code>Creepster-Regular.ttf</code><span>B-movie horror.</span></div></li><li><p class="try" data-default="The Last Lighthouse" style="font-family:'Rye-Regular'">The Last Lighthouse</p>
+<div><code>Rye-Regular.ttf</code><span>Western poster.</span></div></li><li><p class="try" data-default="The Last Lighthouse" style="font-family:'PirataOne-Regular'">The Last Lighthouse</p>
+<div><code>PirataOne-Regular.ttf</code><span>Blackletter. Pirates, gothic.</span></div></li><li><p class="try" data-default="The Last Lighthouse" style="font-family:'BlackOpsOne-Regular'">The Last Lighthouse</p>
+<div><code>BlackOpsOne-Regular.ttf</code><span>Military stencil. Science fiction, action.</span></div></li><li><p class="try" data-default="The Last Lighthouse" style="font-family:'Staatliches-Regular'">The Last Lighthouse</p>
+<div><code>Staatliches-Regular.ttf</code><span>Compact poster capitals. Crime, documentary.</span></div></li></ul>
+<h3>Italics</h3><ul class="fonts"><li><p class="try" data-default="You said nobody lived here." style="font-family:'BalsamiqSans-BoldItalic'">You said nobody lived here.</p>
+<div><code>BalsamiqSans-BoldItalic.ttf</code><span>Used for *starred* words with Balsamiq Sans.</span></div></li><li><p class="try" data-default="You said nobody lived here." style="font-family:'ComicNeue-BoldItalic'">You said nobody lived here.</p>
+<div><code>ComicNeue-BoldItalic.ttf</code><span>Used for *starred* words with Comic Neue.</span></div></li><li><p class="try" data-default="You said nobody lived here." style="font-family:'AlegreyaSans-BoldItalic'">You said nobody lived here.</p>
+<div><code>AlegreyaSans-BoldItalic.ttf</code><span>Used for *starred* words with Alegreya Sans.</span></div></li><li><p class="try" data-default="You said nobody lived here." style="font-family:'CourierPrime-BoldItalic'">You said nobody lived here.</p>
+<div><code>CourierPrime-BoldItalic.ttf</code><span>Used for *starred* words with Courier Prime.</span></div></li></ul>
+
+<h2 id="layouts">Page layouts</h2>
+<p>Ways to divide a page. A comic mixes several, so these are not part of your choice.</p>
+<div class="grid">
+<article><div class="page bleed"><div style="flex:1"><i></i></div></div><b>cover</b><span>One picture to the edges, with the title on it. Slide 1.</span><pre>rows = [[&quot;a&quot;]]
+heights = [1]
+margin = 0
+border = false</pre><button data-copy="rows = [[&quot;a&quot;]]
+heights = [1]
+margin = 0
+border = false">Copy layout</button></article>
+<article><div class="page"><div style="flex:1"><i></i></div></div><b>splash</b><span>One framed picture. A reveal or an entrance.</span><pre>rows = [[&quot;a&quot;]]
+heights = [1]</pre><button data-copy="rows = [[&quot;a&quot;]]
+heights = [1]">Copy layout</button></article>
+<article><div class="page"><div style="flex:1.35"><i></i></div><div style="flex:1"><i></i></div></div><b>two-beats</b><span>Big moment, then the reply.</span><pre>rows = [[&quot;a&quot;], [&quot;b&quot;]]
+heights = [1.35, 1]</pre><button data-copy="rows = [[&quot;a&quot;], [&quot;b&quot;]]
+heights = [1.35, 1]">Copy layout</button></article>
+<article><div class="page"><div style="flex:1"><i></i></div><div style="flex:1.8"><i></i></div></div><b>slow-reveal</b><span>A thin strip of tension, then the payoff.</span><pre>rows = [[&quot;a&quot;], [&quot;b&quot;]]
+heights = [1, 1.8]</pre><button data-copy="rows = [[&quot;a&quot;], [&quot;b&quot;]]
+heights = [1, 1.8]">Copy layout</button></article>
+<article><div class="page"><div style="flex:1"><i></i></div><div style="flex:1.2"><i></i></div><div style="flex:0.8"><i></i></div></div><b>three-strips</b><span>Three wide shots. Travel, time passing, calm.</span><pre>rows = [[&quot;a&quot;], [&quot;b&quot;], [&quot;c&quot;]]
+heights = [1, 1.2, 0.8]</pre><button data-copy="rows = [[&quot;a&quot;], [&quot;b&quot;], [&quot;c&quot;]]
+heights = [1, 1.2, 0.8]">Copy layout</button></article>
+<article><div class="page"><div style="flex:1.15"><i></i></div><div style="flex:1"><i></i><i></i></div></div><b>wide-then-pair</b><span>Set the scene, then two close-ups.</span><pre>rows = [[&quot;a&quot;], [&quot;b&quot;, &quot;c&quot;]]
+heights = [1.15, 1]</pre><button data-copy="rows = [[&quot;a&quot;], [&quot;b&quot;, &quot;c&quot;]]
+heights = [1.15, 1]">Copy layout</button></article>
+<article><div class="page"><div style="flex:1"><i></i></div><div style="flex:1.05"><i></i><i></i></div><div style="flex:0.9"><i></i></div></div><b>story-beat</b><span>The everyday page: scene, exchange, reaction.</span><pre>rows = [[&quot;a&quot;], [&quot;b&quot;, &quot;c&quot;], [&quot;d&quot;]]
+heights = [1, 1.05, 0.9]</pre><button data-copy="rows = [[&quot;a&quot;], [&quot;b&quot;, &quot;c&quot;], [&quot;d&quot;]]
+heights = [1, 1.05, 0.9]">Copy layout</button></article>
+<article><div class="page"><div style="flex:0.95"><i></i><i></i></div><div style="flex:1.2"><i></i></div><div style="flex:0.85"><i></i></div></div><b>fast-start</b><span>Two quick shots, then it opens up.</span><pre>rows = [[&quot;a&quot;, &quot;b&quot;], [&quot;c&quot;], [&quot;d&quot;]]
+heights = [0.95, 1.2, 0.85]</pre><button data-copy="rows = [[&quot;a&quot;, &quot;b&quot;], [&quot;c&quot;], [&quot;d&quot;]]
+heights = [0.95, 1.2, 0.85]">Copy layout</button></article>
+<article><div class="page"><div style="flex:1"><i></i><i></i></div><div style="flex:1"><i></i><i></i></div></div><b>four-grid</b><span>Four equal shots. Fast action or comic timing.</span><pre>rows = [[&quot;a&quot;, &quot;b&quot;], [&quot;c&quot;, &quot;d&quot;]]
+heights = [1, 1]</pre><button data-copy="rows = [[&quot;a&quot;, &quot;b&quot;], [&quot;c&quot;, &quot;d&quot;]]
+heights = [1, 1]">Copy layout</button></article>
+</div>
+
+<h2 id="text">Balloons and text</h2>
+<p>Every kind of text a panel can hold, drawn by Comix itself.</p>
+<div class="grid kinds">
+<article><img src="samples/text-speech.png" alt="Example of speech" width="420" height="260" loading="lazy"><b>speech</b><span>Ordinary talk.</span><pre>{ at = [0.5, 0.35], tail = [0.5, 0.9], say = &quot;Is it *always* this quiet?&quot; }</pre><button data-copy="{ at = [0.5, 0.35], tail = [0.5, 0.9], say = &quot;Is it *always* this quiet?&quot; }">Copy text line</button></article>
+<article><img src="samples/text-shout.png" alt="Example of shout" width="420" height="260" loading="lazy"><b>shout</b><span>Shouting or alarm.</span><pre>{ kind = &quot;shout&quot;, at = [0.5, 0.4], tail = [0.5, 0.95], say = &quot;Get down!&quot; }</pre><button data-copy="{ kind = &quot;shout&quot;, at = [0.5, 0.4], tail = [0.5, 0.95], say = &quot;Get down!&quot; }">Copy text line</button></article>
+<article><img src="samples/text-thought.png" alt="Example of thought" width="420" height="260" loading="lazy"><b>thought</b><span>Thinking, not said aloud.</span><pre>{ kind = &quot;thought&quot;, at = [0.5, 0.35], tail = [0.5, 0.95], say = &quot;They all stopped.&quot; }</pre><button data-copy="{ kind = &quot;thought&quot;, at = [0.5, 0.35], tail = [0.5, 0.95], say = &quot;They all stopped.&quot; }">Copy text line</button></article>
+<article><img src="samples/text-caption.png" alt="Example of caption" width="420" height="260" loading="lazy"><b>caption</b><span>The narrator, time or place.</span><pre>{ kind = &quot;caption&quot;, at = [0.08, 0.3], say = &quot;Nobody came back that winter.&quot; }</pre><button data-copy="{ kind = &quot;caption&quot;, at = [0.08, 0.3], say = &quot;Nobody came back that winter.&quot; }">Copy text line</button></article>
+<article><img src="samples/text-ripple.png" alt="Example of ripple" width="420" height="260" loading="lazy"><b>ripple</b><span>A watery or magical voice.</span><pre>{ kind = &quot;ripple&quot;, at = [0.5, 0.35], tail = [0.5, 0.9], say = &quot;I am the *tide*.&quot; }</pre><button data-copy="{ kind = &quot;ripple&quot;, at = [0.5, 0.35], tail = [0.5, 0.9], say = &quot;I am the *tide*.&quot; }">Copy text line</button></article>
+<article><img src="samples/text-ripple-caption.png" alt="Example of ripple-caption" width="420" height="260" loading="lazy"><b>ripple-caption</b><span>A magical narrator.</span><pre>{ kind = &quot;ripple-caption&quot;, at = [0.08, 0.3], say = &quot;Every night, I breathe in.&quot; }</pre><button data-copy="{ kind = &quot;ripple-caption&quot;, at = [0.08, 0.3], say = &quot;Every night, I breathe in.&quot; }">Copy text line</button></article>
+<article><img src="samples/text-sfx.png" alt="Example of sfx" width="420" height="260" loading="lazy"><b>sfx</b><span>A sound effect.</span><pre>{ kind = &quot;sfx&quot;, at = [0.5, 0.5], say = &quot;KRASH!&quot; }</pre><button data-copy="{ kind = &quot;sfx&quot;, at = [0.5, 0.5], say = &quot;KRASH!&quot; }">Copy text line</button></article>
+<article><img src="samples/text-title.png" alt="Example of title" width="420" height="260" loading="lazy"><b>title</b><span>The title on a cover.</span><pre>{ kind = &quot;title&quot;, at = [0.5, 0.5], say = &quot;Nightfall&quot;, scale = 0.8 }</pre><button data-copy="{ kind = &quot;title&quot;, at = [0.5, 0.5], say = &quot;Nightfall&quot;, scale = 0.8 }">Copy text line</button></article>
+</div>
+</main>
+
+<aside id="choice" aria-label="Your choice">
+<div class="mock"><img id="m-img" src="" alt="Preview of your choice"><i id="m-title">Nightfall</i><i id="m-cap">It was raining the night she came back.</i><i id="m-say">WHO&rsquo;S<br>THERE?</i><i id="m-sfx">KRASH!</i></div>
+<small>A rough preview. The finished lettering is placed panel by panel.</small>
+<details><summary>Change single fonts</summary><div class="mix">
+<label>Titles<select data-role="title_font"><option value="">From the set</option><optgroup label="Speech"><option>BalsamiqSans-Bold.ttf</option><option>ComicNeue-Bold.ttf</option><option>Kalam-Bold.ttf</option><option>CaveatBrush-Regular.ttf</option><option>PatrickHand-Regular.ttf</option><option>WalterTurncoat-Regular.ttf</option></optgroup><optgroup label="Captions"><option>AlegreyaSans-Bold.ttf</option><option>CourierPrime-Bold.ttf</option><option>SpecialElite-Regular.ttf</option><option>IMFeENsc28P.ttf</option><option>ShareTechMono-Regular.ttf</option></optgroup><optgroup label="Sound effects"><option>Bangers-Regular.ttf</option><option>Anton-Regular.ttf</option><option>LuckiestGuy-Regular.ttf</option><option>BowlbyOne-Regular.ttf</option><option>Knewave-Regular.ttf</option><option>PermanentMarker-Regular.ttf</option><option>RubikWetPaint-Regular.ttf</option><option>RockSalt-Regular.ttf</option><option>SedgwickAveDisplay-Regular.ttf</option></optgroup><optgroup label="Titles"><option>CinzelDecorative-Black.ttf</option><option>BebasNeue-Regular.ttf</option><option>Limelight-Regular.ttf</option><option>PlayfairDisplaySC-Black.ttf</option><option>AbrilFatface-Regular.ttf</option><option>Creepster-Regular.ttf</option><option>Rye-Regular.ttf</option><option>PirataOne-Regular.ttf</option><option>BlackOpsOne-Regular.ttf</option><option>Staatliches-Regular.ttf</option></optgroup></select></label>
+<label>Speech<select data-role="font"><option value="">From the set</option><optgroup label="Speech"><option>BalsamiqSans-Bold.ttf</option><option>ComicNeue-Bold.ttf</option><option>Kalam-Bold.ttf</option><option>CaveatBrush-Regular.ttf</option><option>PatrickHand-Regular.ttf</option><option>WalterTurncoat-Regular.ttf</option></optgroup><optgroup label="Captions"><option>AlegreyaSans-Bold.ttf</option><option>CourierPrime-Bold.ttf</option><option>SpecialElite-Regular.ttf</option><option>IMFeENsc28P.ttf</option><option>ShareTechMono-Regular.ttf</option></optgroup><optgroup label="Sound effects"><option>Bangers-Regular.ttf</option><option>Anton-Regular.ttf</option><option>LuckiestGuy-Regular.ttf</option><option>BowlbyOne-Regular.ttf</option><option>Knewave-Regular.ttf</option><option>PermanentMarker-Regular.ttf</option><option>RubikWetPaint-Regular.ttf</option><option>RockSalt-Regular.ttf</option><option>SedgwickAveDisplay-Regular.ttf</option></optgroup><optgroup label="Titles"><option>CinzelDecorative-Black.ttf</option><option>BebasNeue-Regular.ttf</option><option>Limelight-Regular.ttf</option><option>PlayfairDisplaySC-Black.ttf</option><option>AbrilFatface-Regular.ttf</option><option>Creepster-Regular.ttf</option><option>Rye-Regular.ttf</option><option>PirataOne-Regular.ttf</option><option>BlackOpsOne-Regular.ttf</option><option>Staatliches-Regular.ttf</option></optgroup></select></label>
+<label>Captions<select data-role="caption_font"><option value="">From the set</option><optgroup label="Speech"><option>BalsamiqSans-Bold.ttf</option><option>ComicNeue-Bold.ttf</option><option>Kalam-Bold.ttf</option><option>CaveatBrush-Regular.ttf</option><option>PatrickHand-Regular.ttf</option><option>WalterTurncoat-Regular.ttf</option></optgroup><optgroup label="Captions"><option>AlegreyaSans-Bold.ttf</option><option>CourierPrime-Bold.ttf</option><option>SpecialElite-Regular.ttf</option><option>IMFeENsc28P.ttf</option><option>ShareTechMono-Regular.ttf</option></optgroup><optgroup label="Sound effects"><option>Bangers-Regular.ttf</option><option>Anton-Regular.ttf</option><option>LuckiestGuy-Regular.ttf</option><option>BowlbyOne-Regular.ttf</option><option>Knewave-Regular.ttf</option><option>PermanentMarker-Regular.ttf</option><option>RubikWetPaint-Regular.ttf</option><option>RockSalt-Regular.ttf</option><option>SedgwickAveDisplay-Regular.ttf</option></optgroup><optgroup label="Titles"><option>CinzelDecorative-Black.ttf</option><option>BebasNeue-Regular.ttf</option><option>Limelight-Regular.ttf</option><option>PlayfairDisplaySC-Black.ttf</option><option>AbrilFatface-Regular.ttf</option><option>Creepster-Regular.ttf</option><option>Rye-Regular.ttf</option><option>PirataOne-Regular.ttf</option><option>BlackOpsOne-Regular.ttf</option><option>Staatliches-Regular.ttf</option></optgroup></select></label>
+<label>Sound effects<select data-role="sfx_font"><option value="">From the set</option><optgroup label="Speech"><option>BalsamiqSans-Bold.ttf</option><option>ComicNeue-Bold.ttf</option><option>Kalam-Bold.ttf</option><option>CaveatBrush-Regular.ttf</option><option>PatrickHand-Regular.ttf</option><option>WalterTurncoat-Regular.ttf</option></optgroup><optgroup label="Captions"><option>AlegreyaSans-Bold.ttf</option><option>CourierPrime-Bold.ttf</option><option>SpecialElite-Regular.ttf</option><option>IMFeENsc28P.ttf</option><option>ShareTechMono-Regular.ttf</option></optgroup><optgroup label="Sound effects"><option>Bangers-Regular.ttf</option><option>Anton-Regular.ttf</option><option>LuckiestGuy-Regular.ttf</option><option>BowlbyOne-Regular.ttf</option><option>Knewave-Regular.ttf</option><option>PermanentMarker-Regular.ttf</option><option>RubikWetPaint-Regular.ttf</option><option>RockSalt-Regular.ttf</option><option>SedgwickAveDisplay-Regular.ttf</option></optgroup><optgroup label="Titles"><option>CinzelDecorative-Black.ttf</option><option>BebasNeue-Regular.ttf</option><option>Limelight-Regular.ttf</option><option>PlayfairDisplaySC-Black.ttf</option><option>AbrilFatface-Regular.ttf</option><option>Creepster-Regular.ttf</option><option>Rye-Regular.ttf</option><option>PirataOne-Regular.ttf</option><option>BlackOpsOne-Regular.ttf</option><option>Staatliches-Regular.ttf</option></optgroup></select></label>
+</div></details>
+<pre id="code"></pre>
+<button class="main" id="copy">Copy choice for Claude</button>
+<p id="said" role="status"></p>
+</aside>
+</div>
+<script>
+const D={"images": {"house": "samples/house.jpg", "look-pop": "samples/look-pop.jpg", "look-storybook": "samples/look-storybook.jpg", "look-daylight": "samples/look-daylight.jpg", "look-ember": "samples/look-ember.jpg", "look-fantasy": "samples/look-fantasy.jpg", "look-film": "samples/look-film.jpg", "look-gloom": "samples/look-gloom.jpg", "look-klein": "samples/look-klein.jpg", "look-noir": "samples/look-noir.jpg", "look-oil": "samples/look-oil.jpg", "look-retro": "samples/look-retro.jpg", "look-zimage": "samples/look-zimage.jpg"}, "fonts": {"house": {"title_font": "CinzelDecorative-Black.ttf", "font": "ComicNeue-Bold.ttf", "caption_font": "ComicNeue-Bold.ttf", "sfx_font": "Bangers-Regular.ttf"}, "letters-adventure": {"title_font": "Rye-Regular.ttf", "font": "Kalam-Bold.ttf", "caption_font": "AlegreyaSans-Bold.ttf", "sfx_font": "LuckiestGuy-Regular.ttf"}, "letters-classic": {"title_font": "PlayfairDisplaySC-Black.ttf", "font": "BalsamiqSans-Bold.ttf", "caption_font": "IMFeENsc28P.ttf", "sfx_font": "Knewave-Regular.ttf"}, "letters-clean": {"title_font": "BebasNeue-Regular.ttf", "font": "BalsamiqSans-Bold.ttf", "caption_font": "AlegreyaSans-Bold.ttf", "sfx_font": "Anton-Regular.ttf"}, "letters-horror": {"title_font": "Creepster-Regular.ttf", "font": "CaveatBrush-Regular.ttf", "caption_font": "SpecialElite-Regular.ttf", "sfx_font": "RubikWetPaint-Regular.ttf"}, "letters-noir": {"title_font": "Limelight-Regular.ttf", "font": "BalsamiqSans-Bold.ttf", "caption_font": "CourierPrime-Bold.ttf", "sfx_font": "PermanentMarker-Regular.ttf"}, "letters-scifi": {"title_font": "BlackOpsOne-Regular.ttf", "font": "BalsamiqSans-Bold.ttf", "caption_font": "ShareTechMono-Regular.ttf", "sfx_font": "BowlbyOne-Regular.ttf"}}},$=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+const fam=f=>'"'+f.replace(/\.ttf$/,'')+'"',mock={title_font:'#m-title',font:'#m-say',caption_font:'#m-cap',sfx_font:'#m-sfx'};
+let saved={};try{saved=JSON.parse(localStorage.getItem('comix-styles'))||{}}catch{}
+const pick=(n,v)=>(all(`input[name=${n}]`).find(i=>i.value===v)||$(`input[name=${n}]`)).checked=true;
+pick('look',saved.look);pick('letters',saved.letters);
+all('select').forEach(s=>{s.value=(saved.own||{})[s.dataset.role]||'';if(s.selectedIndex<0)s.value=''});
+function state(){return{look:$('input[name=look]:checked').value,letters:$('input[name=letters]:checked').value,
+  own:Object.fromEntries(all('select').filter(s=>s.value).map(s=>[s.dataset.role,s.value]))}}
+function settings({look,letters,own}){
+  const names=[look,letters].filter(n=>n!=='house'),o={...own};
+  // Starred words use the matching italic when there is one, otherwise the same font.
+  if(o.font)o.emphasis_font=[...document.fonts].some(f=>f.family.replace(/"/g,'')===o.font.replace('-Bold.ttf','-BoldItalic'))?o.font.replace('-Bold.','-BoldItalic.'):o.font;
+  // Captions follow the speech font unless set, so keep the set's caption font when only speech changes.
+  if(o.font&&!o.caption_font)o.caption_font=D.fonts[letters].caption_font;
+  const lines=Object.entries(o).map(([k,v])=>`${k} = "${v}"`);
+  return `presets = ${JSON.stringify(names).replace(/,/g,', ')}`+(lines.length?`\n\n[lettering]\n${lines.join('\n')}`:'')}
+function show(){
+  const s=state(),f={...D.fonts[s.letters],...s.own},src=D.images[s.look];
+  $('#m-img').src=src;$('#m-img').style.visibility=src?'':'hidden';
+  for(const r in mock)$(mock[r]).style.fontFamily=fam(f[r]);
+  $('#code').textContent=settings(s);
+  try{localStorage.setItem('comix-styles',JSON.stringify(s))}catch{}}
+async function copy(t){
+  const a=document.createElement('textarea'),back=document.activeElement;a.value=t;a.style.cssText='position:fixed;top:0;opacity:0';document.body.append(a);a.select();
+  const ok=document.execCommand('copy');a.remove();back.focus({preventScroll:true});
+  if(!ok){try{await navigator.clipboard.writeText(t)}catch{$('#said').textContent='Could not copy. Select the text above and copy it yourself.';return false}}
+  return true}
+document.addEventListener('change',e=>{if(e.target.matches('input[type=radio],select')){$('#said').textContent='';show()}});
+$('#words').addEventListener('input',e=>all('.try').forEach(p=>p.textContent=e.target.value||p.dataset.default));
+$('#copy').addEventListener('click',async()=>{const s=state();
+  if(await copy(`For the next comic, use the look "${s.look}" and the lettering "${s.letters}". In the story's settings.toml:\n\n${settings(s)}`))$('#said').textContent='Copied. Paste it to Claude with your story idea.'});
+all('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const t=b.textContent;if(await copy(b.dataset.copy)){b.textContent='Copied';setTimeout(()=>b.textContent=t,1500)}}));
+show();
+</script>
+</body>
+</html>

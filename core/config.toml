@@ -1,0 +1,67 @@
+# Shared settings for every story. A story overrides any of these in its own settings.toml.
+
+[forge]
+root = "C:/Users/vishv/Desktop/Code/sd-webui-forge-neo"
+port = 7861   # not 7860: that one is served to the tailnet
+args = ["--uv", "--cuda-malloc", "--pin-shared-memory", "--disable-mmap", "--cuda-stream", "2", "--reserve-vram", "1.4", "--disable-gpu-warning"]
+checkpoint = "krea2_turbo_nvfp4.safetensors"
+modules = ["VAE/qwen_image_vae.safetensors", "text_encoder/qwen3vl_4b_fp8_scaled.safetensors"]   # under Forge's models folder
+
+[sampling]
+steps = 8
+cfg = 1
+sampler = "Euler"
+scheduler = "Simple"
+negative = ""        # ignored at cfg 1
+megapixels = 0.86    # panel area; the shape comes from the page layout
+candidates = 2       # images made per panel
+# shift = 9          # only for models that need it, such as Z-Image
+seed = 1000          # candidates use seed, seed+1, ...
+
+[style]
+# Added to the end of every panel prompt.
+prompt = "Semi-realistic graphic novel panel, realistic human proportions and facial anatomy, detailed expressive face, confident ink linework, heavy black shadows, muted painterly colors, cinematic lighting. graphic novel earthy ink style"
+# Used instead for panels marked scene = true: no mention of faces, so no stray people appear.
+scene_prompt = "Graphic novel panel with no people, confident ink linework, heavy black shadows, muted painterly colors, cinematic lighting. graphic novel earthy ink style"
+loras = { krea2_graphic_novel_earthy_ink = 0.6 }
+
+[page]
+format = "portrait"
+margin = 40          # also keeps art inside the profile grid's side crop
+gutter = 16
+border = 4
+background = "#ffffff"
+
+[formats]            # pixels; use one format for a whole carousel
+portrait = [1080, 1350]   # 4:5, the tallest shape that can be uploaded automatically
+tall = [1080, 1440]       # 3:4, same shape as the profile grid; Instagram refuses it for automatic uploads
+square = [1080, 1080]
+story = [1080, 1920]      # Stories / Reels cover
+
+[lettering]
+font = "ComicNeue-Bold.ttf"     # in core/fonts
+emphasis_font = "ComicNeue-BoldItalic.ttf"   # for *starred* words
+title_font = "CinzelDecorative-Black.ttf"
+sfx_font = "Bangers-Regular.ttf"
+# caption_font = "..."   # captions use `font` unless this is set
+# Text size is chosen for each bubble: few words are large, many words are small, always within these limits.
+size_min = 34        # do not go lower: posts are read on a phone
+size_max = 50
+caption_max = 42
+short = 12           # characters: this many or fewer get the largest size
+long = 85            # this many or more get size_min
+weight = 0.022       # extra stroke thickness, as a share of the size
+max_cover = 0.27     # largest share of its panel one bubble may cover (half as much again when text is at size_min)
+reach = 0.3          # how far a bubble may move from `at` to find room, as a share of the panel's short side (twice that at size_min)
+tail_max = 110       # longest tail, in pixels
+sfx_size = 110
+title_size = 120
+uppercase = true     # speech, thought and shout
+caption_fill = "#f6e7bd"
+
+[export]
+quality = 95
+max_slides = 20      # Instagram's carousel limit
+
+[post]
+ai_label = true        # show Instagram's "AI info" label on the post

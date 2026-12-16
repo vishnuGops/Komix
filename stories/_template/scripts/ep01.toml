@@ -1,0 +1,69 @@
+# {{title}}, {{episode}}. One episode is one Instagram post; each [[page]] is one slide.
+#
+# rows     panel ids, top to bottom; panels in the same row sit side by side
+# heights  relative row heights
+# prompt   shot type, action and setting. {name} inserts a character or location.
+#          Leave empty space in the picture where a bubble will go.
+# scene    true for panels without people
+# pick     the seed of the image you chose from the contact sheets
+#
+# margin   0 makes a full-bleed page such as a cover (add border = false)
+#
+# Text: kind = speech (default), thought, shout, caption, sfx, title,
+#              ripple or ripple-caption (wavy blue, for a watery or magical voice)
+#       say  = the words; *starred* words are emphasised
+#       at   = [x, y] from 0 to 1 across the panel: bubble centre, or a caption's top-left corner
+#       tail = [x, y] where the bubble points: the speaker's mouth, or an edge for someone off-panel
+#       Text size and line breaks are automatic: short lines are large, long ones smaller (limits in core/config.toml).
+#       End every line with punctuation. Keep speech under about 60 characters in half-width panels.
+#       font = "Kalam-Bold.ttf" gives this text its own font, e.g. for a letter or one character's voice.
+#       size = 40 forces a size for one bubble; scale works on sfx and title only.
+# avoid    [[left, top, right, bottom], ...] from 0 to 1: faces and key objects that text must not cover.
+#          Fill it in after choosing images. Bubbles then move or shrink to keep clear.
+#       Rough positions are fine at first. Adjust them after `gen`, then `render` again.
+
+[post]
+caption = """
+{{title}}, {{episode}}.
+
+Swipe to read. What would you do?
+"""
+hashtags = ["webcomic", "graphicnovel", "comicart"]
+
+[[page]]
+alt = "Iris works late in a clock shop. Every clock stops at once and she looks up in alarm."
+rows = [["p1a"], ["p1b", "p1c"]]
+heights = [1.1, 1]
+
+[[page.panel]]
+id = "p1a"
+prompt = "Wide shot of {shop}. On the right, {iris}, sits at a workbench repairing a pocket watch with tweezers. The left side is dark shelves of clocks."
+text = [
+  { kind = "caption", at = [0.03, 0.05], say = "Nobody brings clocks in after midnight." },
+  { at = [0.3, 0.45], tail = [0.66, 0.52], say = "Almost got you..." },
+]
+
+[[page.panel]]
+id = "p1b"
+scene = true
+prompt = "Extreme close-up of an antique brass pocket watch lying on a dark wooden workbench, its hands at twelve, dramatic lamp light. No people."
+text = [{ kind = "sfx", at = [0.5, 0.2], say = "TOK!", angle = 10 }]
+
+[[page.panel]]
+id = "p1c"
+prompt = "Close-up of {iris}, looking up in alarm, dark shelves of clocks behind. The face is in the lower two thirds of the frame."
+text = [{ kind = "thought", at = [0.5, 0.12], tail = [0.8, 0.3], say = "They all stopped." }]
+
+[[page]]
+alt = "A knock at the shop door. Iris opens it to an empty, rainy street."
+rows = [["p2a"], ["p2b"]]
+
+[[page.panel]]
+id = "p2a"
+prompt = "Medium shot inside {shop}. On the left, {iris}, turns sharply toward a closed wooden shop door with a dark glass window on the right."
+text = [{ kind = "shout", at = [0.68, 0.16], tail = [0.44, 0.42], say = "We're closed!" }]
+
+[[page.panel]]
+id = "p2b"
+prompt = "Wide shot from behind of {iris:coat}, standing in an open doorway at night, looking out at an empty rainy cobblestone street lit by one street lamp."
+text = [{ kind = "caption", at = [0.03, 0.8], say = "To be continued." }]

@@ -1,0 +1,9 @@
+[project]
+name = "comix"
+version = "0.1.0"
+description = "Story comics for Instagram, generated with Forge Neo"
+requires-python = ">=3.12"
+dependencies = ["pillow>=12"]
+
+[tool.uv]
+package = false

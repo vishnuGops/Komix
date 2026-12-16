@@ -1,0 +1,8 @@
+# Literary and period stories: serif titles, old-print captions.
+
+[lettering]
+font = "BalsamiqSans-Bold.ttf"
+emphasis_font = "BalsamiqSans-BoldItalic.ttf"
+caption_font = "IMFeENsc28P.ttf"
+title_font = "PlayfairDisplaySC-Black.ttf"
+sfx_font = "Knewave-Regular.ttf"

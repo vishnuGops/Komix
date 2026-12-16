@@ -1,0 +1,667 @@
+# Tidebound, complete story: cover + 19 pages. See _template/scripts/ep01.toml for what each field means.
+
+[post]
+caption = """
+TIDEBOUND
+
+In a city that floods every night, Kesh takes a job that pays too well: deliver a sealed box, and do not listen to it.
+
+Swipe to read the whole story. Would you have delivered it?
+"""
+hashtags = ["webcomic", "graphicnovel", "fantasycomic", "comicart", "tidebound"]
+
+# ------------------------------------------------------------ cover
+[[page]]
+alt = "Cover. Tidebound. Kesh stands on a rooftop over a flooded city holding a glowing iron box, with a huge pale eye beneath the water."
+rows = [["cover"]]
+margin = 0
+border = false
+[[page.panel]]
+id = "cover"
+prompt = "Epic comic book cover illustration. Split view above and below the waterline. In the middle {kesh:run}, stands heroically on a small tiled rooftop that sticks out of the flood, holding an open iron box in both arms with bright sea-blue light and swirling water pouring out of it. Behind her is {vell} at night. The whole bottom third of the picture is deep dark water beneath the rooftop, and in it {maw}, stares up at her, filling the full width of the picture. Large empty dark stormy sky across the top quarter."
+text = [
+  { kind = "title", at = [0.5, 0.11], say = "Tidebound", color = "#e9f6f4" },
+]
+
+# ------------------------------------------------------------ act 1
+[[page]]
+alt = "Vell at dusk: bells ring as the sea floods the streets. Kesh leaps between rooftops."
+rows = [["p01a"], ["p01b"]]
+heights = [1.8, 1]
+[[page.panel]]
+id = "p01a"
+pick = 1000
+prompt = "Grand wide establishing shot of {vell} at orange dusk, being flooded by the sea. A violent surge of foaming seawater pours through the streets between the towers, swallowing doorways and ground floors, waves splashing against walls. In the left foreground a stone bell tower with a big swinging bronze bell. Tiny {folk}, hurry up outside staircases above the water carrying baskets and chickens."
+text = [
+  { kind = "caption", at = [0.5, 0.03], say = "Vell. Every night at dusk, the sea comes in." },
+  { kind = "sfx", at = [0.28, 0.4], say = "BONNNG!", angle = 10 },
+  { kind = "sfx", at = [0.36, 0.53], say = "BONNNG!", angle = 6, scale = 0.75 },
+  { kind = "caption", at = [0.58, 0.9], say = "They call it the Drown." },
+]
+[[page.panel]]
+id = "p01b"
+avoid = [[0.38, 0.12, 0.62, 0.55]]
+pick = 1000
+prompt = "Dynamic action shot seen from above at dusk: {kesh:run}, in mid-leap over a wide gap between two tiled rooftops, coat flaring, a cloth parcel strapped to her back. The whole gap below her is deep turquoise sea water with white foaming waves crashing against the house walls. Old fantasy city of stone and timber. She is in the centre of the frame."
+text = [
+  { kind = "caption", at = [0.03, 0.06], say = "Smart people go upstairs." },
+  { kind = "caption", at = [0.72, 0.84], say = "I go *across*." },
+]
+
+[[page]]
+alt = "Kesh lands on a roof, hides from a Warden patrol boat, and swings home to her little brother Tam."
+rows = [["p02a", "p02b"], ["p02c"], ["p02d"]]
+heights = [1, 0.85, 1.05]
+[[page.panel]]
+id = "p02a"
+avoid = [[0.55, 0.02, 0.9, 0.4]]
+prompt = "Action shot of {kesh:run}, landing in a crouching roll on a steep tiled roof at dusk, a loose roof tile skittering off the edge."
+text = [
+  { kind = "sfx", at = [0.72, 0.89], say = "TAKKA-TAK!", scale = 0.6, angle = 6 },
+]
+[[page.panel]]
+id = "p02b"
+avoid = [[0.33, 0.4, 0.67, 0.9]]
+pick = 1001
+prompt = "High angle view down into a flooded dark canal street at night: a wooden patrol boat with {wardens}, a big lantern on the prow throwing a bright beam of light up across the rooftops."
+text = [
+  { kind = "shout", at = [0.5, 0.13], tail = [0.41, 0.42], say = "Halt, in the name of the Tidewardens!" },
+]
+[[page.panel]]
+id = "p02c"
+avoid = [[0.27, 0.05, 0.5, 0.6]]
+pick = 1001
+prompt = "Wide shot of {kesh}, lying flat on a tiled roof behind a brick chimney at night, grinning mischievously, a bright beam of lantern light passing just over her head. She is on the left, dark empty sky on the right."
+text = [
+  { at = [0.76, 0.24], tail = [0.46, 0.47], say = "Halt in the name of *no*." },
+]
+[[page.panel]]
+id = "p02d"
+avoid = [[0.1, 0.1, 0.28, 0.6], [0.58, 0.2, 0.72, 0.52]]
+pick = 1000
+prompt = "Wide night shot. A crooked narrow timber house stands in a flooded canal street, dark seawater all around it, waves lapping over its front steps, moonlight on the water. In its lit window on the right the face of a small boy is pressed to the glass. On the left {kesh:run}, swings through the air above the water, hanging from a laundry line."
+text = [
+  { kind = "shout", at = [0.82, 0.14], tail = [0.67, 0.4], say = "Kesh!" },
+]
+
+[[page]]
+alt = "At home, Kesh counts savings for a dry room. A sealed note slides under the door."
+rows = [["p03a"], ["p03b", "p03c"]]
+heights = [1.15, 1]
+[[page.panel]]
+id = "p03a"
+avoid = [[0.17, 0.3, 0.33, 0.56], [0.67, 0.02, 0.9, 0.35], [0.82, 0.38, 1.0, 0.75]]
+prompt = "Inside a cramped shabby candle-lit room, water seeping over the top step of a stairwell onto the floorboards. On the left {tam}, kneels floating a folded paper boat in a puddle, looking up. On the right {kesh}, sits at a small table dropping coins into a chipped clay jar."
+text = [
+  { at = [0.19, 0.1], tail = [0.27, 0.32], say = "Is it enough yet? For the dry room?" },
+  { at = [0.58, 0.07], tail = [0.71, 0.3], say = "Forty more crowns." },
+]
+[[page.panel]]
+id = "p03b"
+avoid = [[0.12, 0.4, 0.88, 0.88]]
+scene = true
+prompt = "Close-up of a chipped clay jar nearly full of gold coins on a wooden table by candlelight. Painted on the jar in a child's wobbly handwriting are the words \"TOWER ROOM\"."
+text = [{ kind = "caption", at = [0.04, 0.04], say = "Forty crowns between us and wet stairs forever." }]
+[[page.panel]]
+id = "p03c"
+avoid = [[0.15, 0.62, 0.7, 0.88]]
+pick = 1000
+prompt = "Low angle close shot at floor level: a folded paper note sealed with blue wax slides under an old wooden door over wet floorboards. The light brown hand of a girl in a patched rust-red coat sleeve reaches for it from the right. Only her hand and sleeve are visible. Candlelight, dark door above."
+text = [
+  { at = [0.36, 0.12], tail = [0.0, 0.3], say = "Who sends letters during the Drown?" },
+  { at = [0.64, 0.3], tail = [1.0, 0.45], say = "Someone who pays." },
+]
+
+[[page]]
+alt = "In a smugglers' tavern a hooded client offers Kesh five hundred crowns to carry a chained iron box."
+rows = [["p04a"], ["p04b", "p04c"], ["p04d"]]
+heights = [1, 1.1, 0.85]
+[[page.panel]]
+id = "p04a"
+avoid = [[0.66, 0.15, 0.98, 0.85], [0.52, 0.5, 0.8, 0.85], [0.03, 0.4, 0.5, 0.7]]
+prompt = "Wide shot of a smoky crowded candle-lit tavern full of smugglers. In a corner booth on the right sits {client}, with {box} on the table."
+text = [{ kind = "caption", at = [0.03, 0.05], say = "The Drowned Bell. Top floor. Best smugglers in Vell." }]
+[[page.panel]]
+id = "p04b"
+avoid = [[0.3, 0.12, 0.72, 0.62]]
+prompt = "Medium close-up of {kesh}, sitting at a dark tavern table, arms folded, wary and suspicious expression. Her face is in the lower half of the frame, dark smoky room above her."
+text = [
+  { at = [0.5, 0.84], tail = [0.52, 0.6], say = "Five hundred crowns? Nobody pays that for a box." },
+]
+[[page.panel]]
+id = "p04c"
+avoid = [[0.35, 0.5, 0.85, 0.9]]
+prompt = "Close-up of a black-gloved hand pushing a heavy leather coin purse across a dark wooden table, the sleeve of a dark cloak, a glint of a round brass badge in the shadows behind. Dark empty background in the upper half."
+text = [
+  { at = [0.5, 0.14], tail = [0.0, 0.34], say = "Half now. The Spire before the midnight peak. Do not open it." },
+  { at = [0.62, 0.38], tail = [0.0, 0.46], say = "Do not *listen* to it." },
+]
+[[page.panel]]
+id = "p04d"
+avoid = [[0.25, 0.02, 0.49, 0.62], [0.55, 0.35, 0.95, 0.95]]
+prompt = "Wide shot: on the left {kesh}, leans close and stares uneasily at {box} on the tavern table on the right. Very faint wavy blue lines of light curl off the box as if it is humming."
+text = [
+  { at = [0.63, 0.13], tail = [0.46, 0.5], say = "...Listen to it?" },
+]
+
+[[page]]
+alt = "Kesh sets out across the rooftops for the distant Spire, watched by a man with a hooked pole. The box hums."
+rows = [["p05a"], ["p05b", "p05c"], ["p05d"]]
+heights = [1.1, 1, 0.8]
+[[page.panel]]
+id = "p05a"
+avoid = [[0.28, 0.05, 0.46, 0.4], [0.7, 0.02, 0.82, 0.85]]
+prompt = "Wide night shot. On the left {kesh:run}, climbs out of a glowing tavern window onto a roof with {box} strapped to her back. Far away on the right across the flooded city rises {spire}, under moonlight."
+text = [
+  { kind = "caption", at = [0.43, 0.06], say = "The Spire. Home of the Tidewardens. Furthest point in Vell." },
+]
+[[page.panel]]
+id = "p05b"
+avoid = [[0.4, 0.08, 0.66, 0.4]]
+prompt = "Medium shot of {corvin}, standing half in shadow on a dark rooftop at night, watching something in the distance with a faint smile. Dark sky above his head."
+text = [
+  { at = [0.45, 0.86], tail = [0.52, 0.4], say = "Still running the long way round, kid." },
+]
+[[page.panel]]
+id = "p05c"
+avoid = [[0.6, 0.03, 0.86, 0.32]]
+prompt = "Dynamic side view of {kesh:run}, running along a narrow roof ridge at night with a black iron box strapped to her back, faint sea-blue light glowing from the seams of the box. Dark sky above."
+text = [
+  { kind = "sfx", at = [0.2, 0.11], say = "hmmmmm...", scale = 0.42, angle = 5, color = "#8fdcee" },
+]
+[[page.panel]]
+id = "p05d"
+avoid = [[0.6, 0.0, 0.88, 0.68]]
+prompt = "Close-up of {kesh}, glaring annoyed over her shoulder at a black iron box strapped to her back that glows blue at the seams, night sky behind. Her face is on the right side, dark empty sky on the left."
+text = [
+  { at = [0.22, 0.2], tail = [0.62, 0.6], say = "Do NOT do that." },
+]
+
+[[page]]
+alt = "Masked scavengers ambush Kesh. The box crashes open and a huge pale eye looks out."
+rows = [["p06a"], ["p06b", "p06c"], ["p06d"]]
+heights = [1, 1, 0.9]
+[[page.panel]]
+id = "p06a"
+avoid = [[0.18, 0.08, 0.55, 0.45], [0.72, 0.02, 0.84, 0.3]]
+pick = 1000
+prompt = "Action shot on a rooftop at night. On the left three {gullers}, holding hooks and nets, burst up out of an open roof hatch. On the far right, apart from them, {kesh:run}, skids to a stop facing them, shocked, a black iron box on her back."
+text = [
+  { kind = "shout", at = [0.4, 0.82], tail = [0.47, 0.42], say = "That's the Warden box! Grab it!" },
+]
+[[page.panel]]
+id = "p06b"
+avoid = [[0.15, 0.1, 0.42, 0.35], [0.58, 0.08, 0.9, 0.4]]
+pick = 1000
+prompt = "Dynamic fight on a rooftop edge at night: {kesh:run}, throws a powerful high kick, her foot hitting the chest of a scavenger in a white gull mask, who flies backwards off the roof with arms flailing, a fishing net falling loose in the air, flood water far below."
+text = [{ kind = "sfx", at = [0.6, 0.87], say = "SPLOOSH!", scale = 0.8, angle = 8, color = "#8fdcee" }]
+[[page.panel]]
+id = "p06c"
+avoid = [[0.3, 0.22, 0.75, 0.7]]
+scene = true
+pick = 1001
+prompt = "A black iron box wrapped in chain crashes down onto a tiled roof at the moment of impact, tilted on one corner, broken roof tiles and sparks exploding outward, a chain link snapping, dramatic speed lines, night sky. Empty rooftop."
+text = [{ kind = "sfx", at = [0.5, 0.14], say = "KRANG!", angle = -8 }]
+[[page.panel]]
+id = "p06d"
+avoid = [[0.28, 0.2, 0.72, 0.78]]
+scene = true
+pick = 1001
+prompt = "Extreme close-up, dark night: one enormous round pale glowing eye with a black pupil peers out from a dark slot between two edges of heavy black riveted iron, the lid above and the rim below. Bright sea-blue light and wisps of glowing water spill out of the slot around the eye. The eye fills the centre of the picture. A snapped chain in the foreground."
+text = [{ kind = "caption", at = [0.05, 0.84], say = "Oh no." }]
+
+# ------------------------------------------------------------ act 2
+[[page]]
+alt = "Ebb, a small glowing tide god, uncoils from the box and blasts the scavengers off the roof with seawater."
+rows = [["p07a"], ["p07b", "p07c"], ["p07d"]]
+heights = [1, 1, 1]
+[[page.panel]]
+id = "p07a"
+avoid = [[0.58, 0.22, 0.86, 0.55]]
+scene = true
+prompt = "Wide shot at night on a tiled rooftop: {ebb}, rises out of an open black iron box in a swirl of glowing water, stretching luxuriously like a cat waking up, eyes half closed. It is on the right, dark empty night sky on the left."
+text = [
+  { kind = "ripple", at = [0.24, 0.17], tail = [0.6, 0.35], say = "Ahhhh. Three days in a tin can." },
+  { kind = "ripple", at = [0.24, 0.5], tail = [0.6, 0.42], say = "Do you know how *stuffy* it is in there?" },
+]
+[[page.panel]]
+id = "p07b"
+avoid = [[0.22, 0.1, 0.46, 0.42], [0.55, 0.05, 0.86, 0.38], [0.28, 0.52, 0.74, 0.95]]
+prompt = "In the foreground {ebb}, seen from behind at the bottom of the frame, glowing fiercely. Facing it, two {gullers}, frozen in fear holding up iron hooks on a rooftop at night, lit by blue light."
+text = [{ kind = "ripple", at = [0.25, 0.46], tail = [0.42, 0.62], say = "Boo." }]
+[[page.panel]]
+id = "p07c"
+prompt = "A huge column of seawater erupts beside a rooftop at night and blasts two scavengers with white bird masks through the air off the roof, spray and foam everywhere."
+text = [{ kind = "sfx", at = [0.5, 0.88], say = "FWOOOSSH!", scale = 0.75, angle = 5, color = "#8fdcee" }]
+[[page.panel]]
+id = "p07d"
+avoid = [[0.2, 0.02, 0.42, 0.5], [0.6, 0.1, 0.82, 0.65]]
+prompt = "Wide shot on a wet rooftop at night. On the left {kesh}, soaking wet, sits on the tiles leaning back in shock and points a finger at {ebb}, which sits perched on the edge of an open black iron box on the right looking amused."
+text = [
+  { at = [0.46, 0.1], tail = [0.39, 0.32], say = "What. Are. You." },
+  { kind = "ripple", at = [0.87, 0.36], tail = [0.72, 0.28], say = "Rude, mostly. Also the tide." },
+]
+
+[[page]]
+alt = "Kesh rages at Ebb for flooding her home. Ebb turns serious."
+rows = [["p08a", "p08b"], ["p08c"], ["p08d"]]
+heights = [1, 1, 0.85]
+[[page.panel]]
+id = "p08a"
+avoid = [[0.35, 0.15, 0.66, 0.56]]
+pick = 1001
+prompt = "Medium shot of {kesh}, soaking wet and angry on a rooftop at night, gripping a square iron box lid in both hands like a weapon. Her face is in the lower two thirds of the frame, dark sky above."
+text = [
+  { at = [0.36, 0.85], tail = [0.48, 0.57], say = "You're the *tide*? You flood my house *every night*?" },
+]
+[[page.panel]]
+id = "p08b"
+avoid = [[0.2, 0.05, 0.85, 0.5]]
+scene = true
+pick = 1000
+prompt = "One single portrait of {ebb}, with a smug self-satisfied smile and half-closed eyes, sitting on top of a black iron box, admiring its own raised little front paw. Plain dark night sky fills the background."
+text = [
+  { kind = "ripple", at = [0.5, 0.88], tail = [0.5, 0.35], say = "You're welcome." },
+]
+[[page.panel]]
+id = "p08c"
+avoid = [[0.62, 0.05, 0.84, 0.55]]
+pick = 1000
+prompt = "Wide shot of {kesh}, on the right, furious and shouting, one arm flung out toward {vell} at night behind her, flooded streets and wet stairs with tiny lit windows on the left."
+text = [
+  { kind = "shout", at = [0.2, 0.15], tail = [0.64, 0.36], say = "Welcome?!" },
+  { at = [0.24, 0.5], tail = [0.64, 0.42], say = "My brother sleeps with his boots on! Half this city lives on stairs!" },
+]
+[[page.panel]]
+id = "p08d"
+avoid = [[0.24, 0.05, 0.6, 0.72]]
+scene = true
+pick = 1000
+prompt = "Close-up of {ebb}, its glow dimmed, looking up with a serious and sad expression, on a dark rooftop at night. It is on the left side, dark empty night on the right."
+text = [{ kind = "ripple", at = [0.74, 0.3], tail = [0.5, 0.5], say = "And the other half lives at all. Want to know *why*?" }]
+
+[[page]]
+alt = "Ebb shows Kesh a vision: the tide's weight holds the Deep Gate shut against the Undermaw."
+rows = [["p09a"], ["p09b", "p09c"], ["p09d"]]
+heights = [1.05, 1.1, 0.9]
+[[page.panel]]
+id = "p09a"
+scene = true
+prompt = "Mystical vision in glowing blue and dark tones: a cross-section view of {vell} from the side, and beneath it seawater pouring down through a maze of tunnels deep into the dark earth."
+text = [{ kind = "ripple-caption", at = [0.03, 0.06], say = "Every night I breathe in. The sea fills Vell, then runs down into the dark." }]
+[[page.panel]]
+id = "p09b"
+scene = true
+pick = 1000
+prompt = "Mystical deep underwater vision in dark blue-green tones: {gate}, seen from far away, tiny fish for scale, the heavy water pressing the doors shut."
+text = [{ kind = "ripple-caption", at = [0.05, 0.04], say = "The weight of it holds the Deep Gate closed." }]
+[[page.panel]]
+id = "p09c"
+avoid = [[0.22, 0.15, 0.8, 0.8]]
+scene = true
+pick = 1000
+prompt = "Horror vision in almost total darkness: {maw}, glowing in the black, and {tendrils} pressing against the thin gap between two giant stone doors."
+text = [
+  { kind = "ripple-caption", at = [0.05, 0.04], say = "Because of what's behind it." },
+  { kind = "ripple-caption", at = [0.4, 0.88], say = "The Undermaw." },
+]
+[[page.panel]]
+id = "p09d"
+avoid = [[0.24, 0.33, 0.34, 0.66], [0.6, 0.08, 0.76, 0.58]]
+pick = 1000
+prompt = "Wide shot on a rooftop at night. On the right {kesh}, steps back pale and frightened, a hand to her forehead. On the left {ebb}, sits on an iron box looking at her seriously. Empty dark sky between and above them."
+text = [
+  { kind = "ripple", at = [0.3, 0.15], tail = [0.31, 0.36], say = "They want me caged, so the floods stop." },
+  { kind = "ripple", at = [0.45, 0.85], tail = [0.34, 0.5], say = "No tide, no weight on the Gate." },
+  { at = [0.89, 0.14], tail = [0.77, 0.35], say = "...And then it opens." },
+]
+
+[[page]]
+alt = "Kesh looks at her brother's distant window, apologises to Ebb, and closes the box."
+rows = [["p10a"], ["p10b", "p10c"]]
+heights = [1, 1.05]
+[[page.panel]]
+id = "p10a"
+avoid = [[0.26, 0.1, 0.45, 0.34], [0.76, 0.34, 0.88, 0.58]]
+pick = 1001
+prompt = "Quiet wide melancholy shot from behind of {kesh:run}, sitting small on the edge of a roof at night on the left with a black iron box beside her, looking across the dark flooded city at one tiny warm lit window far away on the right with the small silhouette of a child in it."
+text = [
+  { kind = "caption", at = [0.36, 0.05], say = "Five hundred crowns. A dry room. A brother who doesn't sleep in boots." },
+  { kind = "caption", at = [0.6, 0.86], say = "Or a story from a fish." },
+]
+[[page.panel]]
+id = "p10b"
+avoid = [[0.28, 0.1, 0.68, 0.42], [0.6, 0.6, 0.96, 0.8]]
+pick = 1001
+prompt = "Two characters only. {kesh}, with a guilty sad face looks down at the open black iron box in her arms, and inside it {ebb}, looks up at her with big sad eyes. Empty dark night sky above and behind them."
+text = [
+  { at = [0.84, 0.2], tail = [0.66, 0.34], say = "I'm sorry. I've got a brother." },
+  { kind = "ripple", at = [0.5, 0.92], tail = [0.68, 0.74], say = "So did a lot of people, once." },
+]
+[[page.panel]]
+id = "p10c"
+avoid = [[0.42, 0.15, 0.76, 0.42], [0.38, 0.56, 0.85, 0.8]]
+pick = 1001
+prompt = "Medium shot of {kesh}, walking toward the viewer on a rooftop at night with her jaw set, carrying a closed black iron box wrapped in chain against her chest, dim blue light leaking through its cracks, {spire} far behind her."
+text = [
+  { kind = "caption", at = [0.04, 0.03], say = "I told myself it was lying." },
+  { kind = "caption", at = [0.2, 0.91], say = "I told myself a lot of things." },
+]
+
+# ------------------------------------------------------------ act 3
+[[page]]
+alt = "At the top of the Spire the client is revealed as Lady Vane, High Warden of Vell."
+rows = [["p11a"], ["p11b", "p11c"], ["p11d"]]
+heights = [1, 1.05, 0.95]
+[[page.panel]]
+id = "p11a"
+avoid = [[0.12, 0.35, 0.24, 0.6], [0.28, 0.12, 0.48, 0.42], [0.47, 0.45, 0.58, 0.65], [0.78, 0.02, 0.93, 0.3]]
+prompt = "Wide shot of {chamber}. In the centre waits {client}, flanked by two {wardens}. On the right {corvin}, leans casually against a pillar."
+text = [
+  { at = [0.55, 0.1], tail = [0.81, 0.24], say = "Told you she'd make it, my lady. Taught her myself." },
+]
+[[page.panel]]
+id = "p11b"
+avoid = [[0.34, 0.1, 0.7, 0.5]]
+pick = 1000
+prompt = "Medium close-up of {vane}, lowering the hood of a dark cloak from her head with both gloved hands, cold calm expression, brass chamber behind her at night. Dark space above her head."
+text = [
+  { at = [0.5, 0.87], tail = [0.0, 0.66], say = "The High Warden. Of course." },
+]
+[[page.panel]]
+id = "p11c"
+avoid = [[0.14, 0.25, 0.4, 0.55], [0.6, 0.03, 0.9, 0.3]]
+pick = 1000
+prompt = "Medium shot in a brass chamber at night. On the right {vane}, holds out a heavy brown leather drawstring pouch of coins. On the left {kesh}, grips the other end of the pouch and does not let go, looking up at her intensely. Dark space above them."
+text = [
+  { at = [0.28, 0.12], tail = [0.39, 0.37], say = "It says there's something under the Gate." },
+]
+[[page.panel]]
+id = "p11d"
+avoid = [[0.6, 0.0, 0.82, 0.58]]
+pick = 1001
+prompt = "Close-up portrait of {vane}, on the right side of the frame, calm face with cold tired grieving eyes, dark brass chamber behind her, empty shadow on the left."
+text = [
+  { at = [0.29, 0.25], tail = [0.62, 0.42], say = "My mother and sister drowned in the Drown of '89. The Undermaw is a story the tide tells, so we keep drowning for it." },
+  { at = [0.25, 0.76], tail = [0.62, 0.48], say = "Go home, roofrunner." },
+]
+
+[[page]]
+alt = "Ebb is sealed in the Stilling Engine. At midnight every canal in Vell goes still."
+rows = [["p12a"], ["p12b", "p12c"], ["p12d"]]
+heights = [1, 1.05, 0.95]
+[[page.panel]]
+id = "p12a"
+focus = [0.5, 0.0]
+avoid = [[0.36, 0.0, 0.65, 0.9]]
+pick = 1000
+prompt = "Wide shot at night of {engine}, towering in the middle of {chamber}. Inside the water tank floats a tiny glowing bright sapphire-blue axolotl, entirely blue. Two {wardens}, stand on a high platform above the tank and pour a stream of glowing bright blue water down into it out of a black iron box."
+text = [{ kind = "caption", at = [0.03, 0.06], say = "The Stilling Engine." }]
+[[page.panel]]
+id = "p12b"
+avoid = [[0.25, 0.12, 0.78, 0.62]]
+scene = true
+pick = 1000
+prompt = "Close-up of {ebb}, trapped inside a round clear glass water tank, both little front paws pressed flat against the glass, frightened, mouth turned down, big wet pleading eyes looking straight at the viewer. Dark brass machinery around the tank."
+text = [
+  { kind = "ripple", at = [0.5, 0.9], tail = [0.42, 0.54], say = "Kesh." },
+]
+[[page.panel]]
+id = "p12c"
+avoid = [[0.36, 0.05, 0.56, 0.3], [0.58, 0.25, 1.0, 0.85]]
+pick = 1001
+prompt = "Dynamic low angle shot inside a dark brass machine room at night, black shadows: {vane}, pulls down a tall brass lever with both hands, huge gears turning behind her. Beside her a big round ball of glass covered all over in thick white frost and icicles, freezing cold mist pouring off it, blue light inside."
+text = [
+  { kind = "sfx", at = [0.34, 0.74], say = "KA-CHUNNNK!", scale = 0.55, angle = 5 },
+  { kind = "sfx", at = [0.6, 0.91], say = "KKKRRRSSSHHH...", scale = 0.5, angle = -4, color = "#e8f4f8" },
+]
+[[page.panel]]
+id = "p12d"
+avoid = [[0.0, 0.12, 0.28, 0.9]]
+scene = true
+prompt = "Wide night shot: a big round clock tower face showing exactly midnight on the left, and {vell} spread out below, every canal perfectly still and flat like a mirror of black glass reflecting the stars."
+text = [
+  { kind = "sfx", at = [0.62, 0.18], say = "DONG!", angle = 6 },
+  { kind = "caption", at = [0.55, 0.86], say = "And the sea stopped breathing." },
+]
+
+[[page]]
+alt = "The water drains away. The city dances in its first dry night, but Kesh walks home unhappy."
+rows = [["p13a"], ["p13b", "p13c"], ["p13d"]]
+heights = [1, 1.1, 0.95]
+[[page.panel]]
+id = "p13a"
+pick = 1001
+prompt = "Wide night shot of {vell}, after all the water has gone. The canal is completely dry: a deep empty trench of cracked wet brown mud, with wooden boats lying tilted on their sides in the mud and small fish flopping. {folk}, crowd the balconies above, staring down in wonder."
+text = [{ kind = "caption", at = [0.03, 0.05], say = "For the first time in three hundred years, Vell had a dry night." }]
+[[page.panel]]
+id = "p13b"
+avoid = [[0.5, 0.15, 0.72, 0.4], [0.1, 0.2, 0.4, 0.42]]
+prompt = "Joyful night street celebration: {folk}, dance in a muddy drained canal street under strings of warm lanterns, a fiddler plays standing on an upturned boat."
+text = [
+  { kind = "shout", at = [0.36, 0.86], say = "Dry! Dry! Dry!" },
+]
+[[page.panel]]
+id = "p13c"
+avoid = [[0.42, 0.2, 0.66, 0.42], [0.3, 0.02, 0.58, 0.2]]
+prompt = "{tam}, runs barefoot down a muddy street at night toward the viewer, laughing with joy, waving a folded white paper boat over his head, warm lanterns behind. Dark sky above."
+text = [
+  { at = [0.5, 0.88], tail = [0.53, 0.42], say = "Kesh! Kesh, we can walk on the *street*!" },
+]
+[[page.panel]]
+id = "p13d"
+avoid = [[0.68, 0.02, 0.86, 0.9]]
+prompt = "Wide shot of {kesh:run}, walking alone along a dark rooftop at night with her head down and a blank unhappy face, a heavy leather purse hanging from her hand, the warm glow of a street celebration far below. She is on the right, empty dark sky on the left."
+text = [
+  { kind = "caption", at = [0.04, 0.08], say = "Five hundred crowns." },
+  { kind = "caption", at = [0.08, 0.28], say = "It didn't feel like anything." },
+]
+
+[[page]]
+alt = "The canal bed cracks. The Deep Gate opens and the Undermaw rises over Tam."
+rows = [["p14a", "p14b"], ["p14c"], ["p14d"]]
+heights = [0.9, 1.15, 0.95]
+[[page.panel]]
+id = "p14a"
+prompt = "High angle night shot: a deep jagged black crack splits a muddy drained canal street down the middle, frightened {folk}, holding lanterns, stop dancing and look down at it."
+text = [{ kind = "sfx", at = [0.5, 0.87], say = "KRRRAAAKK!", scale = 0.7, angle = 6 }]
+[[page.panel]]
+id = "p14b"
+scene = true
+prompt = "Deep underground darkness: two colossal carved ancient stone doors in a giant arch grinding open a few feet, dust and water falling, a sliver of pale light and pure blackness between them."
+text = [{ kind = "sfx", at = [0.5, 0.87], say = "GRRRNNNNN...", scale = 0.7, angle = -4 }]
+[[page.panel]]
+id = "p14c"
+avoid = [[0.4, 0.25, 0.62, 0.6]]
+prompt = "Epic horror night scene in a street of crooked towers: {tendrils}, thick as trees, rise out of a huge crack in the muddy canal bed, and in the crack {maw}, opens and stares upward, filling the whole width of the street. Tiny {folk}, scream and run away."
+[[page.panel]]
+id = "p14d"
+avoid = [[0.33, 0.4, 0.42, 0.62], [0.47, 0.2, 0.6, 0.68]]
+pick = 1000
+prompt = "Terrifying low angle night shot in a muddy dried-out canal between crooked leaning medieval stone and timber towers: {tam}, small and frozen in the centre, clutching a folded white paper boat, staring up in horror with his mouth open. A gigantic black root-like tendril, thick as a tree trunk, towers over him and curls above his head across the whole sky. Far behind on the left {kesh:run}, sprints toward him."
+text = [
+  { kind = "shout", at = [0.15, 0.2], tail = [0.34, 0.42], say = "TAM!" },
+]
+
+# ------------------------------------------------------------ act 4
+[[page]]
+alt = "Kesh saves Tam, leaves him on a high balcony and sets out to put it right."
+rows = [["p15a"], ["p15b", "p15c"], ["p15d"]]
+heights = [1.1, 1.05, 0.85]
+[[page.panel]]
+id = "p15a"
+avoid = [[0.06, 0.25, 0.34, 0.55]]
+pick = 1000
+prompt = "Dynamic action shot at night high above the street: {kesh:run}, flies through the air swinging from a rope with one hand, legs trailing behind her, holding a small boy in an oversized moss-green sweater tight under her other arm. Filling the whole right side, a colossal black smooth tentacle as wide as a house smashes into the muddy street, mud and broken timber exploding upward."
+text = [
+  { kind = "sfx", at = [0.76, 0.84], say = "WHUMMM!", angle = -6 },
+]
+[[page.panel]]
+id = "p15b"
+avoid = [[0.2, 0.1, 0.4, 0.45], [0.52, 0.1, 0.75, 0.45], [0.28, 0.42, 0.52, 0.6]]
+pick = 1001
+prompt = "On a high stone balcony at night, {tam}, crying and clutching a folded white paper boat, looks up at {kesh}, who kneels in front of him with her hands on his shoulders. Dark sky above."
+text = [
+  { at = [0.22, 0.86], tail = [0.35, 0.4], say = "What *is* it?" },
+  { at = [0.72, 0.88], tail = [0.57, 0.4], say = "Something I let out." },
+]
+[[page.panel]]
+id = "p15c"
+avoid = [[0.25, 0.05, 0.56, 0.42], [0.64, 0.02, 0.86, 0.35]]
+pick = 1000
+prompt = "Shot from behind of {kesh}, standing on a balcony at night looking across the dark city at {spire}, whose glass top blazes with icy white light in the distance. Dark sky above."
+text = [
+  { at = [0.42, 0.85], tail = [0.47, 0.37], say = "Stay up high. Don't come down for anybody." },
+]
+[[page.panel]]
+id = "p15d"
+avoid = [[0.32, 0.02, 0.52, 0.55]]
+pick = 1001
+prompt = "Close-up of {kesh}, with a fierce determined face, pulling her rope tight with both hands, a heavy leather coin purse tied at her belt, night sky behind. She is on the left, empty dark sky on the right."
+text = [
+  { at = [0.77, 0.24], tail = [0.47, 0.5], say = "I'm going to put it *back*." },
+]
+
+[[page]]
+alt = "Kesh climbs the Spire, slips out of her coat to escape Corvin, and cuts his rope."
+rows = [["p16a", "p16b"], ["p16c", "p16d"]]
+heights = [1, 1]
+[[page.panel]]
+id = "p16a"
+avoid = [[0.34, 0.08, 0.64, 0.38]]
+pick = 1000
+prompt = "Dramatic high angle shot of {kesh:run}, climbing the outside of a very tall stone tower hand over hand at night, the city far below wrapped in {tendrils}."
+text = [
+  { kind = "caption", at = [0.04, 0.03], say = "You don't run to the Spire. Nobody runs to the Spire." },
+  { kind = "caption", at = [0.5, 0.92], say = "You climb." },
+]
+[[page.panel]]
+id = "p16b"
+avoid = [[0.26, 0.14, 0.48, 0.36], [0.62, 0.06, 0.86, 0.3]]
+pick = 1000
+prompt = "On a narrow stone ledge high on a tower at night, {corvin}, stands blocking the way on the right with his pole ready, facing {kesh}, on the left who points down at the city below. Dark sky above them."
+text = [
+  { at = [0.28, 0.07], tail = [0.66, 0.18], say = "Can't let you up, kid. Lady pays too well." },
+  { kind = "shout", at = [0.42, 0.88], tail = [0.44, 0.4], say = "Look *down*, Corvin!" },
+]
+[[page.panel]]
+id = "p16c"
+avoid = [[0.16, 0.18, 0.36, 0.36], [0.62, 0.06, 0.88, 0.27]]
+pick = 1000
+prompt = "Dynamic fight on a stone ledge at night: on the right {corvin}, stumbles backward, an empty rust-red coat hanging from the iron hook of his pole. On the left {kesh:nocoat}, ducks away free, smirking. Dark sky above."
+text = [
+  { at = [0.3, 0.09], tail = [0.33, 0.27], say = "You taught me that. Never let them hold the coat." },
+]
+[[page.panel]]
+id = "p16d"
+avoid = [[0.4, 0.06, 0.62, 0.26]]
+pick = 1000
+prompt = "View from above looking straight down: {corvin}, lies flat on his back, sprawled and tangled in a sagging rope cargo net like a hammock, arms and legs spread, his pole beside him, unhurt, looking up with a rueful half smile. The dark night city far below shows through the holes of the net."
+text = [
+  { at = [0.6, 0.37], tail = [0.51, 0.22], say = "...Yeah. I did teach you that." },
+]
+
+[[page]]
+alt = "Vane sees the Undermaw is real. Kesh smashes the frozen glass with her purse of crowns."
+rows = [["p17a"], ["p17b", "p17c"], ["p17d"]]
+heights = [0.9, 1.1, 1]
+[[page.panel]]
+id = "p17a"
+avoid = [[0.17, 0.2, 0.44, 0.72], [0.69, 0.05, 0.84, 0.38]]
+pick = 1000
+prompt = "Wide night shot inside a dark tower room. On the right {vane}, seen in profile facing left, stares out of a great arched window in horror, one gloved hand pressed on the glass, her face lit by pale light. Outside the window on the left, among dark towers at night, {maw}, stares back at her."
+text = [
+  { at = [0.89, 0.15], tail = [0.8, 0.26], say = "It was real." },
+]
+[[page.panel]]
+id = "p17b"
+avoid = [[0.12, 0.16, 0.3, 0.42], [0.76, 0.06, 0.92, 0.26]]
+pick = 1000
+prompt = "Inside a dark brass machine room at night. In the middle stands a huge round ball of solid white ice held in a brass cradle with pipes, icicles hanging from it, faint blue light deep inside. On the left {kesh:nocoat}, runs in shouting. On the right {vane}, turns to her in despair, hands open. Dark shadows above."
+text = [
+  { kind = "shout", at = [0.46, 0.08], tail = [0.27, 0.27], say = "Shut it off!" },
+  { at = [0.6, 0.87], tail = [0.79, 0.4], say = "I can't! The Engine has no release. It was built to hold *forever*!" },
+]
+[[page.panel]]
+id = "p17c"
+avoid = [[0.4, 0.12, 0.62, 0.42]]
+pick = 1001
+prompt = "Heroic low angle action shot inside a dark brass machine room at night: {kesh:nocoat}, standing, leaping forward, swinging a big heavy brown drawstring sack bulging with coins high over her head with both hands like a hammer, shouting fiercely, huge dark gears behind her, cold blue light from below."
+text = [
+  { at = [0.5, 0.9], tail = [0.5, 0.42], say = "Nothing holds forever." },
+]
+[[page.panel]]
+id = "p17d"
+avoid = [[0.42, 0.1, 0.86, 0.9]]
+scene = true
+pick = 1000
+prompt = "Freeze-frame explosion in a dark machine room at night: a heavy brown sack hurled from the upper left crashes into a big sphere of frosted glass and bursts it apart. A web of cracks, jagged shards of glass flying straight at the viewer, gold coins scattering everywhere, blinding bright blue light blasting out of the hole in the glass. Extreme energy, radiating impact lines."
+text = [
+  { kind = "sfx", at = [0.24, 0.84], say = "KRSSSHHHH!", angle = 5, scale = 0.9 },
+]
+
+[[page]]
+alt = "Ebb breathes in. A colossal wave crashes through Vell and slams the Deep Gate shut."
+rows = [["p18a"], ["p18b"]]
+heights = [1, 1.8]
+[[page.panel]]
+id = "p18a"
+avoid = [[0.42, 0.18, 0.61, 0.65]]
+scene = true
+pick = 1001
+prompt = "{ebb}, bursts upward blazing with bright blue light like a star, mouth stretched wide open in a huge roaring breath, a spiral whirlwind of glowing seawater and ice shards spinning around it, in a dark brass machine room at night, tall windows blown open behind."
+text = [
+  { kind = "ripple", at = [0.5, 0.87], tail = [0.49, 0.55], say = "*HHHHHHAAAAAAAAH!*" },
+]
+[[page.panel]]
+id = "p18b"
+avoid = [[0.55, 0.48, 0.9, 0.78]]
+scene = true
+pick = 1000
+prompt = "Epic splash page: a colossal towering sea wave with white foam crashes through {vell} at night, smashing down onto {tendrils} and {maw}, in the street, driving them back into the cracks of the ground."
+text = [
+  { kind = "sfx", at = [0.5, 0.12], say = "BOOOOOOM!", scale = 1.5, angle = 5 },
+  { kind = "caption", at = [0.5, 0.93], say = "And the sea breathed in." },
+]
+
+[[page]]
+alt = "Dawn. The tide drains, Vane removes her badge, and Kesh, Tam and tiny Ebb in a teacup watch the sunrise. Below, the great eye waits behind the closed gate."
+rows = [["p19a", "p19b"], ["p19c"], ["p19d"]]
+heights = [0.95, 1.2, 0.75]
+[[page.panel]]
+id = "p19a"
+avoid = [[0.3, 0.76, 0.45, 0.95]]
+pick = 1000
+prompt = "Golden dawn over {vell}, wet rooftops glittering, shallow water draining gently through the street, scattered gold coins in the gutter, a small child bends down to pick one up."
+text = [
+  { kind = "caption", at = [0.04, 0.03], say = "By morning the Drown went out like it always does." },
+  { kind = "caption", at = [0.47, 0.8], say = "Most of my crowns went with it." },
+]
+[[page.panel]]
+id = "p19b"
+avoid = [[0.38, 0.03, 0.62, 0.32], [0.48, 0.56, 0.68, 0.68]]
+pick = 1000
+prompt = "{vane}, stands alone on a high stone balcony at golden dawn, head bowed, looking at a round brass badge in her open palm, grief on her face, water glittering far below. Pale sky above."
+text = [
+  { at = [0.8, 0.1], tail = [0.59, 0.26], say = "Forgive me." },
+]
+[[page.panel]]
+id = "p19c"
+avoid = [[0.22, 0.02, 0.4, 0.3], [0.64, 0.22, 0.82, 0.5], [0.47, 0.74, 0.59, 0.9]]
+pick = 1001
+prompt = "Warm wide shot at golden sunrise: on the left {kesh:nocoat}, and on the right {tam}, sit side by side on the edge of a tiled roof with feet dangling, smiling tiredly. Between them on the roof stands a chipped white teacup of water, with a tiny glowing blue axolotl-like creature lounging in it. Big open sky above them."
+text = [
+  { at = [0.72, 0.1], tail = [0.74, 0.23], say = "So the stairs are still wet." },
+  { at = [0.1, 0.36], tail = [0.24, 0.24], say = "Yep." },
+  { kind = "ripple", at = [0.52, 0.55], tail = [0.52, 0.74], say = "You're welcome." },
+]
+[[page.panel]]
+id = "p19d"
+avoid = [[0.42, 0.3, 0.58, 0.68]]
+scene = true
+pick = 1001
+prompt = "Deep dark underwater scene: two colossal carved stone doors pressed almost shut. In the narrow dark gap between them, huge wrinkled black scaly eyelids have closed over a gigantic reptilian eye, leaving only one thin glowing pale grey-green sliver. Still, dark, heavy water, a few bubbles."
+text = [
+  { kind = "caption", at = [0.04, 0.08], say = "Not tonight." },
+  { kind = "title", at = [0.82, 0.86], say = "The End", scale = 0.4, color = "#e9f6f4" },
+]

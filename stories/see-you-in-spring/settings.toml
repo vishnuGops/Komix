@@ -1,0 +1,11 @@
+# See You in Spring: ink-blue winter with one warm lantern, against loud green spring.
+
+[sampling]
+seed = 3000
+
+[style]
+prompt = "Storybook graphic novel panel, expressive animal characters with believable anatomy, no humans, confident ink linework, heavy black shadows, painterly colors, cinematic lighting. graphic novel earthy ink style"
+scene_prompt = "Storybook graphic novel panel, no humans, confident ink linework, heavy black shadows, painterly colors, cinematic lighting. graphic novel earthy ink style"
+
+[page]
+background = "#f3f1ea"   # snow white

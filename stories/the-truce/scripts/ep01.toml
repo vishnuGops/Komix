@@ -1,0 +1,378 @@
+# The Truce, complete story: cover + 11 pages. See _template/scripts/ep01.toml for what each field means.
+
+[post]
+caption = """
+THE TRUCE
+
+On the reef, everybody is somebody's lunch. Except in one place.
+
+The strange part is true: cleaner wrasses run real cleaning stations where sharks wait their turn, and a fanged blenny really does disguise itself as one to bite the customers.
+
+Would you swim in?
+"""
+hashtags = ["webcomic", "graphicnovel", "oceanlife", "coralreef", "comicart"]
+
+[[page]]
+alt = "Cover. The Truce. A tiny blue cleaner fish faces the wide open jaws of an enormous tiger shark above a neon reef."
+rows = [["cover"]]
+margin = 0
+border = false
+[[page.panel]]
+id = "cover"
+pick = 2000
+prompt = "Epic comic book cover. Front view of {marrow}, filling the picture with his gigantic jaws wide open, rows of huge white teeth, glowing hot pink mouth. Right in front of the open mouth, tiny and brave in the centre, floats {pip}, seen from the side. Neon corals frame the bottom edge. Deep violet water fills the top quarter of the picture."
+text = [
+  { kind = "title", at = [0.56, 0.058], say = "The Truce", color = "#ffe14d", scale = 1.05 },
+]
+
+[[page]]
+alt = "A dazzling reef full of hunters and hunted. In the middle, predators and prey queue together at a cleaning station."
+rows = [["p01a"], ["p01b"]]
+heights = [1.35, 1]
+[[page.panel]]
+id = "p01a"
+pick = 2001
+prompt = "Spectacular wide view of {reef}, in bright turquoise sunlit water. Everywhere fish chase smaller fish: a barracuda lunges through a glittering silver school, an octopus grabs a crab, a grouper gulps. Sunbeams from above."
+text = [
+  { kind = "caption", at = [0.03, 0.04], say = "On the reef, everybody is somebody's lunch." },
+]
+[[page.panel]]
+id = "p01b"
+avoid = [[0.03, 0.35, 1.0, 0.72]]
+pick = 2000
+prompt = "Wide shot of {station}. A calm orderly queue of fish waits in a line: a huge striped tiger shark, a tiny orange clownfish, a barracuda, a yellow tang, a grouper and a seahorse, all side by side, peaceful and polite."
+text = [
+  { kind = "caption", at = [0.4, 0.86], say = "Except here." },
+]
+
+[[page]]
+alt = "Pip cleans a moray eel's teeth and explains the one rule. Saffi races in with bad news."
+rows = [["p02a"], ["p02b", "p02c"], ["p02d"]]
+heights = [1.1, 1, 0.85]
+[[page.panel]]
+id = "p02a"
+avoid = [[0.28, 0.05, 0.42, 0.3], [0.48, 0.4, 0.9, 0.65]]
+pick = 2001
+prompt = "Close shot of {gloria}, with her mouth stretched wide open showing needle teeth, relaxed happy half-closed eyes. Inside the open mouth {pip}, works cheerfully, picking at a tooth. Pink coral behind."
+text = [
+  { at = [0.78, 0.15], tail = [0.56, 0.44], say = "Open wide, Gloria." },
+  { kind = "caption", at = [0.66, 0.8], say = "I'm Pip. I do teeth." },
+]
+[[page.panel]]
+id = "p02b"
+avoid = [[0.15, 0.25, 0.88, 0.72]]
+pick = 2000
+prompt = "Close-up portrait of {pip}, proud and smiling, hovering in front of a glowing pink coral dome, turquoise water above."
+text = [{ kind = "caption", at = [0.05, 0.04], say = "My station has one rule. *Nobody bites.*" }]
+[[page.panel]]
+id = "p02c"
+avoid = [[0.08, 0.2, 0.92, 0.72]]
+pick = 2000
+prompt = "A tiny orange clownfish floats calmly right beside the giant eye and toothy jaw of {marrow}, both waiting in line politely, hot pink coral below."
+text = [
+  { kind = "caption", at = [0.3, 0.84], say = "We call it the Truce." },
+]
+[[page.panel]]
+id = "p02d"
+avoid = [[0.46, 0.18, 0.7, 0.75]]
+pick = 2000
+prompt = "Wide action shot: {saffi}, rushes in from the right in a panic, fins flared, bubbles trailing behind her, eyes huge. Bright turquoise water and orange coral, empty water on the left."
+text = [
+  { kind = "shout", at = [0.23, 0.32], tail = [0.46, 0.52], say = "Pip! Somebody got *bitten*!" },
+]
+
+[[page]]
+alt = "A wounded parrotfish describes her attacker: small, blue, with a black stripe. Every eye turns to Pip."
+rows = [["p03a"], ["p03b"], ["p03c"]]
+heights = [1, 1.25, 0.75]
+[[page.panel]]
+id = "p03a"
+avoid = [[0.34, 0.05, 0.7, 0.75]]
+pick = 2000
+prompt = "Wide shot of a frightened turquoise and pink parrotfish with a neat round bite missing from her tail fin, trembling in the middle of {crowd}, who stare in shock. Coral reef."
+text = [
+  { at = [0.18, 0.16], tail = [0.35, 0.46], say = "It said it was a cleaner! Little. *Blue.* Black stripe!" },
+]
+[[page.panel]]
+id = "p03b"
+avoid = [[0.35, 0.5, 0.6, 0.75]]
+pick = 2000
+prompt = "Dramatic picture: {pip}, tiny, frightened and alone in a spotlight in the centre of darkness. All around her in a tight ring, many big colorful reef fish with round yellow eyes turn their faces toward her and stare with angry suspicious frowns, half hidden in black shadow."
+[[page.panel]]
+id = "p03c"
+avoid = [[0.55, 0.1, 0.85, 0.9]]
+pick = 2100
+prompt = "{pip}, whole body visible, floats alone on the left side of the picture, seen from the side facing right, shocked, mouth open. Behind her only empty pitch black water with a faint turquoise glow. The right half is empty black water."
+text = [
+  { at = [0.24, 0.3], tail = [0.76, 0.62], say = "...That wasn't me." },
+]
+
+[[page]]
+alt = "The Truce collapses into panic while a lionfish watches, smiling. Old Marrow gives Pip until sunset."
+rows = [["p04a"], ["p04b", "p04c"], ["p04d"]]
+heights = [1.05, 1, 0.9]
+[[page.panel]]
+id = "p04a"
+avoid = [[0.38, 0.28, 0.95, 0.95]]
+pick = 2000
+prompt = "Explosive panic underwater: dozens of colorful reef fish burst outward from the centre in every direction, fleeing toward the viewer with wide frightened eyes and open mouths, a huge silver barracuda with bared fangs lunges through the middle and snaps at a yellow tang, clouds of sand, streaks of bubbles and speed lines, violet dusk water."
+text = [
+  { kind = "sfx", at = [0.6, 0.12], say = "SNAP!", color = "#ff4fa0", angle = -8, scale = 0.9 },
+]
+[[page.panel]]
+id = "p04b"
+avoid = [[0.15, 0.3, 0.58, 0.78]]
+pick = 2001
+prompt = "Portrait of {duke}, watching from the shadow of a purple cave with a sly satisfied smile, spines fanned out, hot pink rim light."
+text = [
+  { at = [0.26, 0.13], tail = [0.26, 0.42], say = "No more truce? What a *pity*." },
+]
+[[page.panel]]
+id = "p04c"
+avoid = [[0.08, 0.04, 0.62, 0.45], [0.08, 0.74, 0.34, 1.0]]
+pick = 2001
+prompt = "Low angle shot: {marrow}, looms huge out of dark violet water above {pip}, who is tiny in the lower left corner looking up."
+text = [
+  { at = [0.7, 0.84], tail = [0.45, 0.5], say = "Eleven years I've kept your rule." },
+]
+[[page.panel]]
+id = "p04d"
+avoid = [[0.4, 0.3, 0.55, 0.7]]
+pick = 2001
+prompt = "Extreme close-up of the cold golden eye of {marrow}, with a tiny reflection of a blue fish in the pupil, dark striped scarred skin around it."
+text = [
+  { at = [0.2, 0.26], tail = [0.55, 0.98], say = "Find who did it by sunset. Or I stop being polite." },
+]
+
+[[page]]
+alt = "Pip and Saffi follow a trail of bitten scales by night, through glowing jellyfish, to a sunken ship."
+rows = [["p05a", "p05b"], ["p05c"], ["p05d"]]
+heights = [0.95, 1.2, 0.9]
+[[page.panel]]
+id = "p05a"
+avoid = [[0.05, 0.3, 0.4, 0.72], [0.45, 0.22, 0.85, 0.72]]
+pick = 2000
+prompt = "{pip}, and {saffi}, side by side, swim close to the dark sea floor and inspect a trail of glittering pink and turquoise fish scales on the sand, dark violet water above."
+text = [
+  { at = [0.3, 0.1], tail = [0.24, 0.32], say = "A messy eater. Good." },
+]
+[[page.panel]]
+id = "p05b"
+avoid = [[0.38, 0.18, 0.74, 0.56]]
+pick = 2000
+prompt = "Close-up of {saffi}, whispering nervously, eyes darting sideways, neon green and violet corals behind, dark water above."
+text = [
+  { at = [0.5, 0.87], tail = [0.6, 0.53], say = "What kind of fish steals a *face*?" },
+]
+[[page.panel]]
+id = "p05c"
+pick = 2001
+prompt = "Breathtaking wide scene in pitch black water: hundreds of giant glowing jellyfish in neon pink, orange, cyan and violet drift like lanterns, with long trailing tentacles. Two tiny fish, one electric blue and one orange, swim between them."
+text = [{ kind = "caption", at = [0.03, 0.05], say = "The trail went through the Lanterns. Don't touch the lights." }]
+[[page.panel]]
+id = "p05d"
+avoid = [[0.5, 0.6, 0.62, 0.82]]
+pick = 2001
+prompt = "Wide shot of a huge sunken galleon lying broken on the sea floor, overgrown with glowing neon pink and orange corals, dark indigo water. Two tiny fish swim toward a black hole in its hull."
+text = [{ kind = "caption", at = [0.6, 0.06], say = "Nobody lives in the wreck. That's what I'd heard." }]
+
+[[page]]
+alt = "Inside the wreck Pip sees her reflection in an old mirror. The reflection opens its mouth on its own, full of fangs."
+rows = [["p06a"], ["p06b", "p06c"], ["p06d"]]
+heights = [1, 1, 1.05]
+[[page.panel]]
+id = "p06a"
+avoid = [[0.2, 0.48, 0.35, 0.68], [0.42, 0.08, 0.57, 0.95]]
+scene = true
+pick = 2000
+prompt = "Wide shot of {wreck}. In the middle leans a tall ornate golden framed mirror crusted with corals. {pip}, small, swims toward it from the left. A shaft of pale light falls on the mirror."
+text = [{ kind = "caption", at = [0.03, 0.06], say = "Inside: old wood, old gold, and me." }]
+[[page.panel]]
+id = "p06b"
+avoid = [[0.12, 0.25, 0.88, 0.65]]
+pick = 2000
+prompt = "{pip}, face to face with an identical electric blue fish with a black stripe inside an ornate golden frame, nose to nose, perfectly symmetrical, calm neutral faces, dark indigo background."
+text = [{ kind = "caption", at = [0.05, 0.04], say = "I looked tired." }]
+[[page.panel]]
+id = "p06c"
+avoid = [[0.26, 0.12, 0.78, 0.72]]
+pick = 2000
+prompt = "Horror comic close-up seen from the front: the face of an evil bright blue monster fish with a black stripe, its mouth stretched open in a huge grin from side to side, packed with long sharp pointed white teeth and two enormous fangs, glaring yellow eyes looking straight at the viewer, inside an ornate golden picture frame, dark indigo shadows."
+text = [
+  { kind = "caption", at = [0.05, 0.88], say = "Then it opened its mouth." },
+]
+[[page.panel]]
+id = "p06d"
+avoid = [[0.28, 0.4, 0.95, 0.72]]
+pick = 2000
+prompt = "Wide shot: on the left {pip}, jerks backward in horror. On the right {echo}, swims out through an empty ornate golden frame toward her, grinning. Dark indigo water, violet light."
+text = [
+  { kind = "caption", at = [0.2, 0.08], say = "*Mine was closed.*" },
+]
+
+[[page]]
+alt = "Echo explains himself. The Duke appears and reveals his plan, and Echo begins to have doubts."
+rows = [["p07a", "p07b"], ["p07c"], ["p07d"]]
+heights = [1, 1.15, 0.85]
+[[page.panel]]
+id = "p07a"
+avoid = [[0.3, 0.31, 0.72, 0.72]]
+pick = 2001
+prompt = "Close-up seen from the front: the sad face of a bright blue fish with a black stripe, drooping yellow eyes looking down, its mouth slightly open showing long sharp pointed white teeth, alone in a dark wooden shipwreck, violet light, dark water above."
+text = [
+  { at = [0.5, 0.12], tail = [0.5, 0.35], say = "Nobody ever lines up for *me*." },
+]
+[[page.panel]]
+id = "p07b"
+avoid = [[0.16, 0.4, 0.5, 0.76]]
+pick = 2001
+prompt = "Close-up of {pip}, angry and confused, dark shipwreck background with pink coral, dark water above."
+text = [
+  { at = [0.32, 0.14], tail = [0.2, 0.6], say = "So you dress like me and *bite* them?" },
+]
+[[page.panel]]
+id = "p07c"
+avoid = [[0.36, 0.15, 0.64, 0.72]]
+pick = 2000
+prompt = "Dramatic wide shot: {duke}, enormous, spreads his huge crimson and white spines like a fan across the whole picture, blocking the exit hole of a dark shipwreck, lit from behind by hot orange light."
+text = [
+  { at = [0.17, 0.15], tail = [0.4, 0.62], say = "He bites. They blame you. The Truce dies." },
+  { at = [0.82, 0.87], tail = [0.56, 0.66], say = "And I dine like a king." },
+]
+[[page.panel]]
+id = "p07d"
+avoid = [[0.58, 0.1, 0.9, 0.92]]
+pick = 2001
+prompt = "Close-up of {echo}, on the right side, suddenly worried and guilty, looking up at something off-panel, a crimson glow on his face, dark empty water on the left."
+text = [
+  { at = [0.2, 0.35], tail = [0.57, 0.77], say = "You said nobody would get *eaten*." },
+]
+
+[[page]]
+alt = "Pip and Saffi escape the Duke through stinging anemones as the water turns sunset red."
+rows = [["p08a"], ["p08b", "p08c"], ["p08d"]]
+heights = [1, 1, 1]
+[[page.panel]]
+id = "p08a"
+pick = 2202
+avoid = [[0.0, 0.0, 0.42, 1.0], [0.6, 0.16, 0.88, 0.46], [0.72, 0.36, 1.0, 0.88]]
+prompt = "Wide side view of an underwater chase in front of a dark shipwreck. On the right side {pip}, and {saffi}, flee toward the right edge, scared, trailing bubbles. On the left side the giant {duke}, facing right, lunges after them with his mouth wide open. Speed lines, orange light."
+text = [
+  { kind = "shout", at = [0.56, 0.72], tail = [0.73, 0.62], say = "Swim!" },
+]
+[[page.panel]]
+id = "p08b"
+avoid = [[0.1, 0.35, 0.8, 0.74]]
+pick = 2001
+prompt = "Dynamic shot of {pip}, weaving at high speed through a dense forest of glowing neon pink and green anemone tentacles, speed lines, black background."
+text = [
+  { kind = "sfx", at = [0.5, 0.87], say = "ZIP! ZIP!", scale = 0.7, color = "#5fe9ff", angle = 6 },
+]
+[[page.panel]]
+id = "p08c"
+avoid = [[0.5, 0.3, 0.84, 0.78]]
+pick = 2000
+prompt = "{duke}, furious, tangled by his own long spines in neon pink and green anemone tentacles, sparks of stinging light, black background."
+text = [
+  { kind = "shout", at = [0.32, 0.86], tail = [0.72, 0.72], say = "My *fins*!" },
+]
+[[page.panel]]
+id = "p08d"
+avoid = [[0.32, 0.25, 0.42, 0.4]]
+scene = true
+pick = 2000
+prompt = "Wide shot of {reef}, under blood-red and orange sunset water, the sun a burning disc seen through the rippling surface above. One tiny electric blue fish with a black stripe races across the picture."
+text = [{ kind = "caption", at = [0.03, 0.06], say = "Sunset." }]
+
+[[page]]
+alt = "With two identical fish and no proof, Pip swims into Old Marrow's open jaws."
+rows = [["p09a"], ["p09b"]]
+heights = [1, 1.7]
+[[page.panel]]
+id = "p09a"
+avoid = [[0.2, 0.45, 0.4, 0.64], [0.43, 0.3, 0.75, 0.75]]
+pick = 2001
+prompt = "Wide shot in blood-red sunset water: {marrow}, huge on the right, faces {pip}, tiny on the left, over a coral dome, {crowd}, watching in the background."
+text = [
+  { at = [0.34, 0.13], tail = [0.35, 0.48], say = "Two blue fish. One bites. One doesn't. There's only one way to tell." },
+]
+[[page.panel]]
+id = "p09b"
+avoid = [[0.3, 0.1, 0.9, 0.88]]
+pick = 2000
+prompt = "Breathtaking splash image: the gigantic wide open jaws of {marrow}, seen from the front, rows of enormous white teeth framing a glowing hot pink throat, blood-red water around. {pip}, tiny, seen from behind, swims straight into the open mouth."
+text = [{ kind = "caption", at = [0.3, 0.92], say = "So I went to work." }]
+
+[[page]]
+alt = "Inside the shark's mouth Pip pulls out an old rusty hook. The crowd is silent, and Echo confesses."
+rows = [["p10a"], ["p10b", "p10c"], ["p10d"]]
+heights = [1.05, 1, 0.95]
+[[page.panel]]
+id = "p10a"
+avoid = [[0.32, 0.1, 0.75, 0.85]]
+pick = 2000
+prompt = "Inside the gigantic open mouth of a shark, hot pink gums and huge white teeth all around. In the centre a very large old rusty brown iron fishing hook with a frayed rope is stuck in the pink gum. Next to the hook floats {pip}, looking at it."
+text = [
+  { at = [0.76, 0.16], tail = [0.56, 0.4], say = "How long has this been in here?" },
+]
+[[page.panel]]
+id = "p10b"
+pick = 2000
+prompt = "Dynamic close-up: a very large curved rusty brown iron fishing hook flies out of hot pink gum with a white starburst impact. {pip}, tugs the frayed rope of the hook with her mouth, bubbles and speed lines."
+text = [
+  { kind = "sfx", at = [0.62, 0.17], say = "POP!", color = "#5fe9ff", angle = -8 },
+]
+[[page.panel]]
+id = "p10c"
+avoid = [[0.4, 0.33, 0.95, 0.72]]
+pick = 2001
+prompt = "Close-up of the golden eye of {marrow}, soft and wet with one shining tear bubble floating up, gentle expression, violet light."
+text = [
+  { at = [0.45, 0.88], tail = [0.62, 0.68], say = "...Eleven years." },
+]
+[[page.panel]]
+id = "p10d"
+avoid = [[0.36, 0.46, 0.64, 0.86]]
+pick = 2000
+prompt = "Wide shot: {echo}, alone in the middle of a clearing, ashamed, head lowered, in front of {crowd}, who stare at him in silence. Violet and orange light."
+text = [
+  { at = [0.66, 0.85], tail = [0.4, 0.74], say = "It was me. The Duke said you'd finally notice me." },
+]
+
+[[page]]
+alt = "Marrow sends the Duke away. Pip offers Echo a job, and the Truce is restored."
+rows = [["p11a", "p11b"], ["p11c"], ["p11d"]]
+heights = [1, 0.8, 1.35]
+[[page.panel]]
+id = "p11a"
+avoid = [[0.6, 0.06, 1.0, 0.42], [0.58, 0.5, 0.92, 0.85]]
+pick = 2000
+prompt = "{marrow}, huge and menacing, leans over {duke}, who shrinks back terrified with his spines folded flat, turquoise dawn water above."
+text = [
+  { at = [0.24, 0.13], tail = [0.66, 0.3], say = "You. Swim. *Far.*" },
+]
+[[page.panel]]
+id = "p11b"
+avoid = [[0.02, 0.36, 0.46, 0.66], [0.52, 0.2, 0.95, 0.85]]
+pick = 2000
+prompt = "{pip}, with a kind smile on the left faces {echo}, on the right who looks up shyly, hot pink coral, bright turquoise water above."
+text = [
+  { at = [0.32, 0.13], tail = [0.4, 0.46], say = "Can you do teeth?" },
+  { at = [0.3, 0.87], tail = [0.53, 0.77], say = "I'm *mostly* teeth." },
+]
+[[page.panel]]
+id = "p11c"
+avoid = [[0.08, 0.4, 0.5, 0.9], [0.6, 0.15, 0.9, 0.85]]
+pick = 2001
+prompt = "Wide shot of a happy queue of {crowd}, with {gloria}, and {saffi}, waiting politely in line across the reef in bright turquoise morning water, sunbeams."
+text = [
+  { kind = "caption", at = [0.02, 0.05], say = "On the reef, everybody is somebody's lunch." },
+]
+[[page.panel]]
+id = "p11d"
+pick = 2202
+prompt = "Joyful picture in bright turquoise sunlit water, sunbeams: front view of {marrow}, with his gigantic jaws wide open, rows of huge clean white teeth and a hot pink mouth, happy relaxed eyes. Inside the open mouth, large and clearly visible, two slender electric blue cleaner wrasse fish, each with one long black stripe running from nose to tail, float side by side among the teeth. Neon corals frame the bottom."
+text = [
+  { kind = "caption", at = [0.03, 0.05], say = "Except here." },
+  { kind = "title", at = [0.83, 0.93], say = "The End", scale = 0.4, color = "#ffe14d" },
+]

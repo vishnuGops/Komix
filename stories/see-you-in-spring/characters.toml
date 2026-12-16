@@ -1,0 +1,21 @@
+# No names in these descriptions: the model writes them on the picture.
+# Wendell: bronze with the dark mask. Death: black, bone and amber eyes. Junie: the only bright green frog.
+
+[wendell]
+look = "a tiny bronze-brown wood frog with a dark brown mask-like stripe across his eyes, a pale cream belly, big round expressive golden eyes, lively eyebrow ridges and a wide smug smiling mouth"
+
+[wendell_old]
+look = "a tiny very old wood frog with faded greyish-bronze wrinkled skin, a dark brown mask-like stripe across his eyes, a pale cream belly, tired half-closed golden eyes and a wide gentle mouth"
+
+[death]
+look = "a very tall gentle figure with a bare white deer skull for a head, branching antlers, a glowing round amber light burning in each eye socket, long white skeleton hands, and a long ragged solid black hooded cloak that covers the whole body and trails on the ground"
+
+[junie]
+look = "a very tiny young bright green frog with a dark stripe across her eyes and huge curious eyes"
+
+[goose]
+look = "a Canada goose with a long black neck and white cheeks"
+
+# For close-ups: the full description above makes the model draw the whole body.
+[death_face]
+look = "a bare white deer skull with branching antlers inside a black hood, a glowing round amber light burning in each eye socket"

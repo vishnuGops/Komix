@@ -1,0 +1,21 @@
+[settings]
+presets = ["letters-horror", "look-film"]
+[settings.sampling]
+candidates = 1
+[[page]]
+alt = "test"
+rows = [["p1"], ["p2", "p3"]]
+heights = [1.15, 1]
+[[page.panel]]
+id = "p1"
+prompt = "Medium shot inside {diner}. On the left, {mara}, sits in a booth with both hands around a white coffee mug. Across the table on the right, {theo}, leans forward and points at a photograph on the table. Empty dark space above them."
+text = [{ kind="caption", at=[0.03,0.05], say="She had *never* told anyone about the photograph." }, { at=[0.72,0.14], tail=[0.72,0.35], say="That's *you*, isn't it?" }]
+[[page.panel]]
+id = "p2"
+prompt = "Close-up of {mara}, looking up with wet eyes, frightened and relieved at once, {diner} out of focus behind. The face is in the lower two thirds of the frame."
+text = [{ at=[0.5,0.1], tail=[0.5,0.6], say="Where did you get this?" }]
+[[page.panel]]
+id = "p3"
+scene = true
+prompt = "Wide shot of a lonely lighthouse on a cliff in a storm at dusk, one beam of light, waves breaking on the rocks."
+text = [{ kind="sfx", at=[0.6,0.85], say="KRASH!" }, { kind="title", at=[0.5,0.15], say="Film", scale=0.8 }]

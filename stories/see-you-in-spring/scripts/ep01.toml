@@ -1,0 +1,534 @@
+# See You in Spring, complete story: cover + 19 pages. See _template/scripts/ep01.toml for what each field means.
+
+[post]
+caption = """
+SEE YOU IN SPRING
+
+Every winter, a small smug frog dies and plays a game with Death. Every winter, he wins.
+
+The strange part is true: wood frogs freeze in winter. No heartbeat, no breathing. Then spring comes, they thaw out, and they hop away.
+
+Who would you ask if they were cold?
+"""
+hashtags = ["webcomic", "graphicnovel", "woodfrog", "comicart", "shortstory"]
+
+[[page]]
+alt = "Cover. See You in Spring. A tiny frog and a towering, antlered Death play a board game on a tree stump in the snow, by lantern light."
+rows = [["cover"]]
+margin = 0
+border = false
+[[page.panel]]
+id = "cover"
+pick = 3001
+prompt = "Storybook cover. Wide shot in {between}. In the lower half, {board}. On the left edge of the stump sits {wendell}, confident. On the right, kneeling and bending low over the stump, {death}. A glowing brass lantern on the snow between them throws warm amber light. The top quarter of the picture is empty black sky."
+text = [
+  { kind = "title", at = [0.5, 0.08], say = "See You", scale = 0.95, color = "#f3f1ea" },
+  { kind = "title", at = [0.5, 0.17], say = "in Spring", scale = 0.95, color = "#a8d65c" },
+]
+
+[[page]]
+alt = "Autumn at a forest pond. Geese fly south. A small smug frog on a log says that he dies."
+rows = [["p01a"], ["p01b"]]
+heights = [1.2, 1]
+[[page.panel]]
+id = "p01a"
+pick = 3100
+scene = true
+prompt = "Wide view of {pond} in late autumn, orange and gold leaves falling, mist on the water, nobody there. A line of geese flies away across a pale sky."
+text = [
+  { kind = "caption", at = [0.03, 0.04], say = "Every autumn, the geese go south." },
+  { kind = "caption", at = [0.42, 0.85], say = "The bears go to bed." },
+]
+[[page.panel]]
+id = "p01b"
+pick = 3001
+avoid = [[0.55, 0.1, 0.9, 0.6]]
+prompt = "Close shot of {wendell}, sitting proudly on a mossy log on the right, chin up, one hand on his chest, orange autumn leaves around. The left side is soft empty mist."
+text = [{ kind = "caption", at = [0.06, 0.4], say = "I die." }]
+
+[[page]]
+alt = "Wendell waves the geese goodbye, tucks himself under the leaves, and freezes. His heartbeat slows and stops."
+rows = [["p02a"], ["p02b", "p02c"], ["p02d"]]
+heights = [1, 1.1, 0.75]
+[[page.panel]]
+id = "p02a"
+pick = 3001
+avoid = [[0.2, 0.55, 0.45, 1.0], [0.6, 0.0, 1.0, 0.45]]
+prompt = "Low wide shot: on the lower left {wendell}, stands on a log and waves cheerfully up at a few geese flying away in a pale autumn sky on the right. Lots of empty sky."
+text = [{ kind = "shout", at = [0.4, 0.24], tail = [0.24, 0.58], say = "See you in spring!" }]
+[[page.panel]]
+id = "p02b"
+pick = 3000
+avoid = [[0.2, 0.25, 0.8, 0.6]]
+prompt = "Close-up of {wendell}, tucking himself under a blanket of brown fallen leaves on the forest floor, cosy, eyes closing, first snowflakes."
+text = [{ kind = "caption", at = [0.05, 0.04], say = "First I find a good leaf." }]
+[[page.panel]]
+id = "p02c"
+pick = 3201
+avoid = [[0.1, 0.33, 0.6, 0.65]]
+prompt = "Close-up of a hibernating bronze-brown wood frog with a dark brown mask-like stripe, fast asleep, its eyelids fully closed into two thin curved lines, curled low and flat, its whole body coated in white frost and ice crystals, tucked among frozen brown leaves, cold pale blue light."
+text = [{ kind = "caption", at = [0.05, 0.04], say = "Then I freeze. All the way through." }]
+[[page.panel]]
+id = "p02d"
+pick = 3000
+scene = true
+prompt = "Wide shot of a silent forest floor buried in smooth blue snow at night, thin birch trunks, nothing moving."
+text = [
+  { kind = "sfx", at = [0.17, 0.3], say = "tha-thump...", scale = 0.55, color = "#d9534a", angle = 0 },
+  { kind = "sfx", at = [0.47, 0.45], say = "thump...", scale = 0.4, color = "#d9534a", angle = 0 },
+  { kind = "caption", at = [0.62, 0.7], say = "Even my heart." },
+]
+
+[[page]]
+alt = "In a black snowfield without stars, a towering figure with a deer skull, antlers and a lantern stands over the tiny frog."
+rows = [["p03a"]]
+[[page.panel]]
+id = "p03a"
+pick = 9000   # seed 3001 with the amber eye lights painted in
+avoid = [[0.28, 0.0, 0.75, 0.83], [0.4, 0.83, 0.6, 1.0]]
+prompt = "Breathtaking tall image of {between}. {death}, stands enormous in the centre, holding up a glowing brass lantern. At the very bottom, tiny in the pool of amber light, {wendell}, seen from behind, looks up at him."
+text = [
+  { kind = "caption", at = [0.03, 0.03], say = "That first winter," },
+  { kind = "caption", at = [0.03, 0.91], say = "somebody was waiting." },
+]
+
+[[page]]
+alt = "Death says the frog is very small. Wendell says Death is very tall, and asks if he is cold. Death does not know how to answer."
+rows = [["p04a"], ["p04b", "p04c"], ["p04d"]]
+heights = [1, 1.1, 0.8]
+[[page.panel]]
+id = "p04a"
+pick = 9000   # seed 3102 with the amber eye lights painted in
+avoid = [[0.55, 0.0, 0.72, 0.45]]
+prompt = "Medium shot in {between}. {death}, bends down toward the viewer, holding a glowing brass lantern low in front of him. One single figure on the right half of the picture. Night, black sky, deep blue snow."
+text = [{ kind = "ripple", at = [0.25, 0.3], tail = [0.6, 0.33], say = "You are very small." }]
+[[page.panel]]
+id = "p04b"
+pick = 3001
+avoid = [[0.3, 0.3, 0.8, 0.62]]
+prompt = "High angle close shot of {wendell}, sitting in the snow and looking up with a frank curious face, warm lantern light, empty dark snow above him."
+text = [{ at = [0.5, 0.84], tail = [0.6, 0.6], say = "You're very tall. Aren't you cold?" }]
+[[page.panel]]
+id = "p04c"
+pick = 3200
+prompt = "Extreme close-up head portrait, the head fills the whole frame: {death_face}, tilted sideways in surprise, the amber lights wide and round. Plain black night sky with falling snow behind."
+[[page.panel]]
+id = "p04d"
+pick = 3101
+avoid = [[0.55, 0.0, 0.66, 0.6], [0.75, 0.2, 1.0, 0.65]]
+scene = true
+prompt = "Wide shot in {between}. {board}, in the middle with a glowing lantern beside it, nobody sitting at it. From the right edge a long white skeleton hand in a black sleeve reaches in, palm up, inviting."
+text = [{ kind = "ripple", at = [0.24, 0.3], tail = [0.99, 0.55], say = "...Please. Sit." }]
+
+[[page]]
+alt = "Death explains the rule: win and you go back, lose and he walks you to a door that stands alone in the snow. Nobody has ever won. Wendell cracks his knuckles."
+rows = [["p05a"], ["p05b", "p05c"]]
+heights = [1, 1]
+[[page.panel]]
+id = "p05a"
+pick = 3000
+avoid = [[0.25, 0.17, 0.345, 0.42], [0.55, 0.0, 0.76, 0.34], [0.55, 0.33, 0.68, 0.58], [0.25, 0.5, 0.6, 0.85]]
+prompt = "Wide shot in {between}. {board}, in the centre with a glowing lantern. On the left side of the stump top sits {wendell}. On the right sits {death}, hunched politely, far too big for the table. Far away behind them a small plain wooden door stands alone in the snow, a thin line of gold light around its edges. Empty black sky above."
+text = [
+  { kind = "ripple", at = [0.88, 0.12], tail = [0.7, 0.4], say = "One game." },
+  { kind = "ripple", at = [0.85, 0.5], tail = [0.67, 0.5], say = "Win, and you go back." },
+  { kind = "ripple", at = [0.8, 0.86], tail = [0.68, 0.58], say = "Lose, and I walk you to the door." },
+]
+[[page.panel]]
+id = "p05b"
+pick = 3000
+avoid = [[0.1, 0.3, 0.66, 0.5]]
+prompt = "Close-up of {wendell}, beside a brown acorn almost as big as he is, squinting with suspicion, dark background, lantern light."
+text = [
+  { at = [0.42, 0.13], tail = [0.4, 0.34], say = "Has anybody ever won?" },
+  { kind = "ripple", at = [0.7, 0.87], tail = [0.99, 0.72], say = "No." },
+]
+[[page.panel]]
+id = "p05c"
+pick = 3000
+avoid = [[0.1, 0.21, 0.9, 0.5]]
+prompt = "Close-up of {wendell}, grinning smugly, stretching his little fingers together like a champion, dark background, warm lantern light."
+text = [{ at = [0.5, 0.1], tail = [0.5, 0.25], say = "Then I'll go first." }]
+
+[[page]]
+alt = "They play. Death's hand hovers over a pebble, then moves it out of the way. Wendell wins."
+rows = [["p06a", "p06b"], ["p06c"], ["p06d"]]
+heights = [1, 1.05, 0.8]
+[[page.panel]]
+id = "p06a"
+pick = 3101
+avoid = [[0.25, 0.3, 0.7, 0.75]]
+prompt = "Close action shot on the flat round top of a tree stump with visible growth rings and a few scratched grid lines: {wendell}, pushes a brown acorn forward with both hands, straining, a few small white pebbles near him, dark snowy night behind, lantern light."
+text = [{ kind = "caption", at = [0.05, 0.04], say = "We played all winter." }]
+[[page.panel]]
+id = "p06b"
+pick = 3102
+avoid = [[0.2, 0.0, 0.85, 0.7]]
+scene = true
+prompt = "Extreme close-up of a long white skeleton hand from a black sleeve sliding a smooth white pebble away from a brown acorn on the flat round top of a tree stump with visible growth rings and a few scratched grid lines. Dark blue snowy night behind, warm lantern light."
+text = [{ kind = "caption", at = [0.05, 0.85], say = "He had a strange way of playing." }]
+[[page.panel]]
+id = "p06c"
+pick = 3001
+avoid = [[0.18, 0.05, 0.45, 0.5]]
+prompt = "Wide shot: {wendell}, leaps in triumph on top of {board}, arms thrown up, acorns and white pebbles bouncing. Dark snowy background, lantern glow."
+text = [{ kind = "shout", at = [0.6, 0.17], tail = [0.42, 0.25], say = "I win! I *win!*" }]
+[[page.panel]]
+id = "p06d"
+pick = 3302
+avoid = [[0.54, 0.0, 0.97, 1.0]]
+prompt = "Close-up on the right half of the picture: {death_face}, his jaw resting on one white skeleton hand, head tilted, looking down fondly. His shoulders are a plain solid black cloak. Plain black night sky with falling snow behind."
+text = [{ kind = "ripple", at = [0.24, 0.4], tail = [0.6, 0.6], say = "So you did. How strange." }]
+
+[[page]]
+alt = "A heartbeat. Wendell thaws and bursts up into an explosion of spring green."
+rows = [["p07a"], ["p07b"]]
+heights = [0.5, 1.5]
+[[page.panel]]
+id = "p07a"
+pick = 3001
+prompt = "Wide extreme close-up of one golden eye of {wendell}, snapping open, melting frost and water drops on bronze skin, first green light."
+text = [{ kind = "sfx", at = [0.89, 0.4], say = "THUMP!", color = "#d9534a", angle = -6, scale = 0.65 }]
+[[page.panel]]
+id = "p07b"
+pick = 3101
+avoid = [[0.22, 0.2, 0.82, 0.9]]
+prompt = "Joyful splash image: {wendell}, huge in the centre of the picture, leaps straight at the viewer with arms and legs spread wide and mouth open in delight, water drops flying. Behind him {pond} in full spring, blazing fresh green and gold sunlight, white blossoms, dragonflies."
+text = [
+  { kind = "caption", at = [0.04, 0.03], say = "And that is how I beat Death. The first time." },
+]
+
+[[page]]
+alt = "The goose is not impressed. The next winter Wendell is back, and asks Death how his year was."
+rows = [["p08a"], ["p08b", "p08c"], ["p08d"]]
+heights = [1.15, 1.05, 0.8]
+[[page.panel]]
+id = "p08a"
+pick = 3000
+avoid = [[0.18, 0.03, 0.43, 0.35], [0.58, 0.42, 0.76, 0.66]]
+prompt = "Funny wide shot in spring sunlight: on the left {goose}, looks down, deeply unimpressed, at {wendell}, small on a log on the right, boasting with his chest puffed out. Green pond, bright empty sky above."
+text = [
+  { at = [0.68, 0.12], tail = [0.41, 0.2], say = "You look awful." },
+  { at = [0.46, 0.8], tail = [0.62, 0.6], say = "I was *dead,* Margaret." },
+]
+[[page.panel]]
+id = "p08b"
+pick = 3000
+avoid = [[0.45, 0.46, 0.8, 0.65]]
+prompt = "Medium shot in {between}: {wendell}, strolls in across the snow with a cheeky grin, leaving tiny footprints, warm lantern light from the right."
+text = [
+  { kind = "caption", at = [0.05, 0.04], say = "The second winter." },
+  { at = [0.5, 0.25], tail = [0.5, 0.52], say = "Miss me?" },
+]
+[[page.panel]]
+id = "p08c"
+pick = 3000
+avoid = [[0.38, 0.35, 0.7, 0.55]]
+prompt = "Close shot of {wendell}, sitting on the edge of a tree stump next to a white pebble, looking up kindly, lantern light, dark sky above."
+text = [{ at = [0.5, 0.13], tail = [0.52, 0.36], say = "So. How was your year?" }]
+[[page.panel]]
+id = "p08d"
+pick = 3202
+avoid = [[0.15, 0.1, 0.5, 1.0]]
+prompt = "Close-up head and shoulders on the left half of the picture: {death_face}, turned down and away shyly, snow resting on the antlers. Plain black night sky with falling snow behind."
+text = [{ kind = "ripple", at = [0.73, 0.4], tail = [0.46, 0.55], say = "Nobody has ever asked me that." }]
+
+[[page]]
+alt = "The third winter. Death admits he has never seen spring, and Wendell describes it to him."
+rows = [["p09a"], ["p09b", "p09c"], ["p09d"]]
+heights = [0.9, 1.1, 0.9]
+[[page.panel]]
+id = "p09a"
+pick = 3102
+avoid = [[0.54, 0.0, 0.68, 0.5], [0.27, 0.42, 0.4, 0.72]]
+prompt = "Wide shot in {between}. {board}, in the centre with a glowing brass lantern on the snow beside it. On the left side of the stump sits {wendell}. On the right sits {death}, leaning closer with interest, amber eye light glowing. Night, black sky, deep blue snow."
+text = [
+  { kind = "caption", at = [0.03, 0.05], say = "The third winter." },
+  { kind = "ripple", at = [0.85, 0.3], tail = [0.66, 0.35], say = "What is it like? Spring?" },
+]
+[[page.panel]]
+id = "p09b"
+pick = 3300
+avoid = [[0.25, 0.42, 0.75, 0.9]]
+prompt = "{wendell}, astonished, holding an acorn in both arms, sitting in the snow in the lower half of the picture. The whole upper half is empty plain black night sky with falling snow."
+text = [{ at = [0.5, 0.19], tail = [0.5, 0.42], say = "You've never *seen* it?" }]
+[[page.panel]]
+id = "p09c"
+pick = 3000
+avoid = [[0.4, 0.0, 0.75, 0.5], [0.6, 0.35, 0.95, 0.62]]
+prompt = "Close-up of {death}, quiet and wistful, looking at a single snowflake on his bony palm, dark sky above."
+text = [{ kind = "ripple", at = [0.42, 0.84], tail = [0.6, 0.48], say = "I only ever get the winter." }]
+[[page.panel]]
+id = "p09d"
+pick = 3000
+avoid = [[0.73, 0.03, 0.92, 0.4]]
+prompt = "Wide shot: {wendell}, stands on {board}, telling a story with wide open arms, on the right. Above the dark snow his shadow on the left seems to bloom into faint green leaves and flowers made of light."
+text = [
+  { at = [0.3, 0.4], tail = [0.73, 0.22], say = "It's *loud.* It's green. Everyone's in love and nobody's polite about it." },
+]
+
+[[page]]
+alt = "The fourth winter. Wendell wins again and tells Death he is terrible at this game."
+rows = [["p10a"], ["p10b", "p10c"]]
+heights = [1, 1.1]
+[[page.panel]]
+id = "p10a"
+pick = 3001
+avoid = [[0.05, 0.14, 0.28, 0.45], [0.77, 0.15, 1.0, 0.4]]
+prompt = "Close view across {board}: {wendell}, on the left, leans on an acorn and points at a white pebble, smug. The long white bony hand of a black-cloaked figure rests on the right edge. Dark snowy background above."
+text = [
+  { kind = "caption", at = [0.03, 0.04], say = "The fourth winter." },
+  { at = [0.53, 0.2], tail = [0.28, 0.25], say = "You left that one open *again.*" },
+]
+[[page.panel]]
+id = "p10b"
+pick = 3100
+avoid = [[0.2, 0.03, 0.75, 0.24]]
+prompt = "Close shot of {death}, chin lifted, looking up at the sky and pretending to be innocent, skeleton fingers tapping together, snow falling. One single figure. Night, black sky, deep blue snow."
+text = [{ kind = "ripple", at = [0.3, 0.42], tail = [0.52, 0.23], say = "Did I?" }]
+[[page.panel]]
+id = "p10c"
+pick = 3200
+avoid = [[0.08, 0.08, 0.92, 0.47]]
+prompt = "Close-up of a bronze-brown wood frog with a dark brown mask-like stripe, laughing hysterically, huge wide open mouth with a pink tongue, eyes squeezed shut into happy curved lines, holding his pale belly with both hands, warm lantern light. Plain black night sky with falling snow behind."
+text = [
+  { at = [0.5, 0.64], tail = [0.5, 0.42], say = "You're *terrible* at this!" },
+  { kind = "caption", at = [0.1, 0.88], say = "I should have wondered why." },
+]
+
+[[page]]
+alt = "Wendell is old. He misses a jump he has made all his life. A tiny green frog asks him what winter is like."
+rows = [["p11a"], ["p11b", "p11c"]]
+heights = [1, 1.1]
+[[page.panel]]
+id = "p11a"
+pick = 3101
+avoid = [[0.1, 0.22, 0.72, 0.6]]
+prompt = "Side view close to the water: {wendell_old}, large in the middle of the picture, stretched out in mid-jump, arms reaching for a green lily pad just out of reach on the right, alarmed wide eyes. Golden late summer pond with reeds."
+text = [
+  { kind = "caption", at = [0.03, 0.04], say = "That summer, the lily pads were further apart." },
+  { kind = "sfx", at = [0.5, 0.83], say = "PLIP!", color = "#8fd3e8", scale = 0.8 },
+]
+[[page.panel]]
+id = "p11b"
+pick = 3001
+avoid = [[0.3, 0.46, 0.7, 0.65]]
+prompt = "Close-up of {junie}, peeking over the edge of a mossy log, full of questions, golden evening light, soft empty background above."
+text = [{ at = [0.5, 0.15], tail = [0.5, 0.45], say = "Wendell? Does winter hurt?" }]
+[[page.panel]]
+id = "p11c"
+pick = 3000
+avoid = [[0.3, 0.26, 0.9, 0.46]]
+prompt = "Close-up portrait of {wendell_old}, resting on a mossy log with a gentle smile, golden evening light, soft empty background above."
+text = [{ at = [0.5, 0.1], tail = [0.55, 0.28], say = "No. And you won't be alone." }]
+
+[[page]]
+alt = "Autumn again. Wendell gives Junie some advice. The goose calls see you in spring, and he does not answer."
+rows = [["p12a"], ["p12b"], ["p12c"]]
+heights = [1.1, 0.9, 0.9]
+[[page.panel]]
+id = "p12a"
+pick = 3000
+avoid = [[0.25, 0.1, 0.48, 0.42], [0.53, 0.47, 0.78, 0.68]]
+prompt = "Medium wide shot in autumn: {wendell_old}, on the left and {junie}, on the right sit side by side on a mossy log by a misty pond, orange leaves falling, soft empty mist above."
+text = [
+  { at = [0.76, 0.18], tail = [0.47, 0.34], say = "If you meet someone tall, ask if he's cold. He won't say. Ask anyway." },
+]
+[[page.panel]]
+id = "p12b"
+pick = 3001
+avoid = [[0.55, 0.15, 0.95, 0.9]]
+prompt = "Wide shot: {goose}, takes off from a misty autumn pond on the right, looking back over her shoulder, pale empty sky on the left."
+text = [{ kind = "shout", at = [0.26, 0.35], tail = [0.54, 0.42], say = "See you in spring, Wendell!" }]
+[[page.panel]]
+id = "p12c"
+pick = 3001
+avoid = [[0.18, 0.28, 0.46, 0.8]]
+prompt = "Quiet wide shot from behind of {wendell_old}, small and alone on a log, looking up at a huge pale empty sky with tiny distant geese, first snowflakes."
+text = [{ kind = "caption", at = [0.58, 0.5], say = "I was always the one who said it." }]
+
+[[page]]
+alt = "The fifth winter. Wendell arrives slowly. Death has come out to meet him, and carries him to the table."
+rows = [["p13a"], ["p13b"]]
+heights = [1, 1.2]
+[[page.panel]]
+id = "p13a"
+pick = 3100
+avoid = [[0.3, 0.6, 0.48, 0.85]]
+prompt = "Very wide lonely shot of {between}. In the foreground {wendell_old}, small, seen from behind, trudges away from the viewer toward a tiny warm lantern light far away on the horizon. His line of footprints trails behind him toward the viewer."
+text = [{ kind = "caption", at = [0.03, 0.05], say = "The fifth winter was a longer walk." }]
+[[page.panel]]
+id = "p13b"
+pick = 9000   # seed 3101 with the amber eye lights painted in
+avoid = [[0.55, 0.04, 0.76, 0.46], [0.74, 0.46, 0.86, 0.58]]
+prompt = "Tender shot in {between}: {death}, kneels in the snow on the right and holds out his open skeleton hand. In the palm sits {wendell_old}, resting. A glowing lantern stands on the snow. Night, black sky, deep blue snow."
+text = [
+  { kind = "ripple", at = [0.24, 0.16], tail = [0.5, 0.28], say = "You are late." },
+  { at = [0.88, 0.3], tail = [0.8, 0.47], say = "Knees." },
+]
+
+[[page]]
+alt = "Wendell makes a terrible move by mistake. Death moves his pebble away instead of taking it, and Wendell understands."
+rows = [["p14a", "p14b"], ["p14c"], ["p14d"]]
+heights = [1, 0.8, 1]
+[[page.panel]]
+id = "p14a"
+pick = 3101
+avoid = [[0.2, 0.22, 0.85, 0.74]]
+prompt = "Close shot on the flat round top of a tree stump with visible growth rings and a few scratched grid lines: {wendell_old}, leans tiredly on a brown acorn, three smooth white pebbles right beside it, dark snowy night behind, lantern light."
+text = [{ kind = "caption", at = [0.05, 0.82], say = "My eyes were bad. I made a terrible move." }]
+[[page.panel]]
+id = "p14b"
+pick = 3102
+avoid = [[0.2, 0.0, 0.85, 0.7]]
+scene = true
+prompt = "Extreme close-up of a long white skeleton hand from a black sleeve sliding a smooth white pebble away from a brown acorn on the flat round top of a tree stump with visible growth rings and a few scratched grid lines. Dark blue snowy night behind, warm lantern light."
+text = [{ kind = "caption", at = [0.05, 0.8], say = "He could have ended it right there." }]
+[[page.panel]]
+id = "p14c"
+pick = 3102
+scene = true
+prompt = "Wide extreme close-up of only the eyes of an old greyish-bronze frog with a dark brown mask-like stripe, two big golden eyes open very wide in sudden shock, lantern light reflected in them, mouth not visible, dark background."
+[[page.panel]]
+id = "p14d"
+pick = 3102
+avoid = [[0.2, 0.58, 0.34, 0.8], [0.55, 0.0, 0.72, 0.5]]
+prompt = "Wide shot in {between}. {board}, in the centre. On the left {wendell_old}, looks up at {death}, on the right, who is frozen still with one skeleton hand on a white pebble. Snow on the ground, no grass. Night, black sky, deep blue snow."
+text = [
+  { at = [0.3, 0.17], tail = [0.27, 0.52], say = "How long have you been losing on purpose?" },
+]
+
+[[page]]
+alt = "Death says he has lost on purpose since the first game, because Wendell asked him if he was cold."
+rows = [["p15a"], ["p15b", "p15c"], ["p15d"]]
+heights = [0.85, 1.1, 1]
+[[page.panel]]
+id = "p15a"
+pick = 3202
+avoid = [[0.5, 0.0, 0.85, 0.95]]
+prompt = "Close-up head and shoulders on the right half of the picture: {death_face}, bowed low in shame, seen in profile facing left, the amber light small and dim. Plain black night sky with falling snow behind."
+text = [{ kind = "ripple", at = [0.25, 0.35], tail = [0.54, 0.55], say = "Since the first game." }]
+[[page.panel]]
+id = "p15b"
+pick = 3101
+avoid = [[0.3, 0.12, 0.9, 0.5]]
+prompt = "Close-up of {wendell_old}, sad and deeply moved, eyes wide, wet and shining with tears, mouth turned down, dark snowy night behind, warm lantern light."
+text = [{ at = [0.5, 0.86], tail = [0.68, 0.48], say = "*Why?*" }]
+[[page.panel]]
+id = "p15c"
+pick = 3102
+avoid = [[0.15, 0.3, 0.9, 0.72]]
+scene = true
+prompt = "Close-up of two white skeleton hands folded together on the lap of a solid black cloak, snowflakes settling on them, dark blue snowy night behind, faint warm light."
+text = [{ kind = "ripple", at = [0.5, 0.14], say = "Everyone who comes here begs." }]
+[[page.panel]]
+id = "p15d"
+pick = 3001
+avoid = [[0.3, 0.0, 0.48, 0.45], [0.62, 0.42, 0.95, 0.9]]
+prompt = "Tender close-up of {death}, on the left, looking down at tiny {wendell_old}, on the right, the lantern between them, snow falling softly, empty black sky above."
+text = [{ kind = "ripple", at = [0.74, 0.2], tail = [0.47, 0.28], say = "You asked if I was cold." }]
+
+[[page]]
+alt = "Wendell pushes the pebble back and asks Death to play properly. Death makes the winning move."
+rows = [["p16a"], ["p16b", "p16c"], ["p16d"]]
+heights = [0.9, 1.2, 0.75]
+[[page.panel]]
+id = "p16a"
+pick = 3100
+avoid = [[0.28, 0.13, 0.46, 0.45], [0.38, 0.4, 0.52, 0.68], [0.53, 0.56, 0.67, 0.8]]
+prompt = "Close shot on the flat round top of a tree stump with visible growth rings and a few scratched grid lines: {wendell_old}, on the left side, pushes a smooth white pebble with both hands toward a single brown acorn, calm and sure, dark blue snowy night behind, lantern light, snow on the ground."
+text = [{ at = [0.73, 0.24], tail = [0.46, 0.3], say = "Put it back. This time, play *properly.*" }]
+[[page.panel]]
+id = "p16b"
+pick = 3000
+avoid = [[0.25, 0.0, 0.85, 0.6]]
+prompt = "Close-up of {death}, pleading and afraid, the amber lights in his eye sockets trembling, snow falling, dark sky above."
+text = [{ kind = "ripple", at = [0.4, 0.85], tail = [0.55, 0.42], say = "If I win, you cannot go back." }]
+[[page.panel]]
+id = "p16c"
+pick = 3000
+avoid = [[0.1, 0.28, 0.9, 0.56]]
+prompt = "Close-up of {wendell_old}, smiling peacefully, warm lantern light on his face, dark empty background above."
+text = [{ at = [0.5, 0.8], tail = [0.5, 0.53], say = "*Five* springs. That's a lot, for a frog." }]
+[[page.panel]]
+id = "p16d"
+pick = 3102
+scene = true
+prompt = "Wide extreme close-up of white skeleton fingers setting a smooth white pebble down right next to a single brown acorn on the flat round top of a tree stump with visible growth rings and a few scratched grid lines, dark blue night behind, soft lantern light, everything still."
+text = [{ kind = "sfx", at = [0.8, 0.3], say = "tok.", scale = 0.6, color = "#f3f1ea", angle = 0 }]
+
+[[page]]
+alt = "Death carries Wendell across the snow to a door. He has never looked through it, because he thinks it is not for him."
+rows = [["p17a"], ["p17b", "p17c"]]
+heights = [1.15, 1]
+[[page.panel]]
+id = "p17a"
+pick = 3201
+avoid = [[0.22, 0.05, 0.4, 0.4], [0.38, 0.42, 0.48, 0.52], [0.74, 0.25, 0.9, 0.9]]
+prompt = "Wide shot in {between}: {death}, walks to the right, large on the left side of the picture. On his outstretched open skeleton palm in front of him sits a small greyish-bronze frog, clearly visible. On the right a plain old wooden door stands alone in the snow, a thin line of gold light around its edges. Night, black sky, deep blue snow."
+text = [
+  { at = [0.57, 0.2], tail = [0.45, 0.43], say = "What's behind it?" },
+]
+[[page.panel]]
+id = "p17b"
+pick = 3302
+avoid = [[0.1, 0.2, 0.9, 0.66]]
+prompt = "Close-up: {death_face}, turned away from a warm gold light that shines from the right edge, one white skeleton hand raised to shield his eyes, plain solid black sleeve and black cloak. Plain black night sky with falling snow behind."
+text = [{ kind = "ripple", at = [0.46, 0.86], tail = [0.62, 0.64], say = "I never look. It is not for me." }]
+[[page.panel]]
+id = "p17c"
+pick = 3201
+avoid = [[0.38, 0.27, 0.85, 0.48]]
+prompt = "Close-up of {wendell_old}, sitting in the open palm of a large white skeleton hand, grinning with mischief, gold light on his face from the right. Plain black night sky with falling snow behind."
+text = [{ at = [0.5, 0.12], tail = [0.6, 0.3], say = "Look *anyway,* you big coward." }]
+
+[[page]]
+alt = "The door opens on a blazing green spring. Death sees it for the first time, and Wendell says see you in spring."
+rows = [["p18a"], ["p18b"]]
+heights = [1.75, 0.75]
+[[page.panel]]
+id = "p18a"
+pick = 9000   # seed 3000 with the amber eye lights painted in
+avoid = [[0.3, 0.1, 0.5, 0.35], [0.45, 0.65, 0.57, 0.8]]
+prompt = "Breathtaking splash image: a single freestanding wooden door frame with its door open, alone in the middle of a vast flat dark blue snowfield under a black sky, no walls, no building. Through the doorway blazes an endless radiant spring, vivid green meadow, blossoms, gold sunlight and a sparkling pond. {death}, seen from behind on the left, stands before it, the green and gold light pouring over his antlers and cloak. On the threshold, tiny, {wendell}, seen from behind, hops away into the light."
+text = [
+  { kind = "ripple", at = [0.16, 0.1], tail = [0.33, 0.25], say = "It *is* loud." },
+]
+[[page.panel]]
+id = "p18b"
+pick = 3000
+avoid = [[0.55, 0.1, 0.82, 0.65]]
+prompt = "Close shot of {wendell}, looking back over his shoulder with a warm smile, on the right, surrounded by blazing green and gold spring light, soft empty green light on the left."
+text = [{ at = [0.28, 0.38], tail = [0.56, 0.5], say = "See you in spring." }]
+
+[[page]]
+alt = "Next winter. Death waits by the board, where a green shoot now grows. Tiny Junie arrives and asks if he is cold. Not anymore, he says."
+rows = [["p19a"], ["p19b", "p19c"], ["p19d"]]
+heights = [0.8, 1.15, 1.05]
+[[page.panel]]
+id = "p19a"
+pick = 9000   # seed 3202 with the amber eye lights painted in
+avoid = [[0.72, 0.0, 0.92, 0.6], [0.6, 0.5, 0.8, 1.0]]
+prompt = "Wide quiet shot in {between}: {death}, sits alone on the right beside {board}, seen from the front, both amber eye lights glowing brightly, a glowing lantern on the snow. At the foot of the stump grows one bright green shoot with two leaves. Night, black sky, deep blue snow."
+text = [{ kind = "ripple", at = [0.3, 0.2], tail = [0.56, 0.42], say = "Hello, small one. How was your year?" }]
+[[page.panel]]
+id = "p19b"
+pick = 3001
+avoid = [[0.35, 0.33, 0.85, 0.55]]
+prompt = "Close shot of {junie}, standing in the snow, looking up bravely, warm lantern light on her face, dark empty sky above."
+text = [{ at = [0.5, 0.12], tail = [0.6, 0.35], say = "You're very tall." }]
+[[page.panel]]
+id = "p19c"
+pick = 3102
+avoid = [[0.15, 0.15, 0.85, 0.55]]
+prompt = "Close-up of {junie}, head tilted, worried and kind, looking up, plain black night sky with falling snow behind her, warm light on her face."
+text = [{ at = [0.5, 0.83], tail = [0.55, 0.54], say = "Wendell said to ask if you're cold." }]
+[[page.panel]]
+id = "p19d"
+pick = 3201
+avoid = [[0.5, 0.0, 0.98, 0.95]]
+prompt = "Close-up head and shoulders on the right half of the picture, seen from the front: {death_face}, the amber lights glowing brighter than ever like two warm lamps, small fresh green leaves growing from the antlers, one skeleton hand below sliding a white pebble aside on a wooden tree stump. Plain black night sky with falling snow behind."
+text = [
+  { kind = "ripple", at = [0.24, 0.35], tail = [0.52, 0.55], say = "Not anymore." },
+  { kind = "title", at = [0.15, 0.92], say = "The End", scale = 0.4, color = "#f3f1ea" },
+]

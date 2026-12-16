@@ -1,0 +1,6 @@
+# Krea 2: pulp crime paperback. Night, rain, hard shadows.
+
+[style]
+prompt = "Semi-realistic pulp noir graphic novel panel, heavy black shadows, moody light, realistic human proportions and facial anatomy, natural detailed expressive face. noir pulp paperback style"
+scene_prompt = "Semi-realistic pulp noir graphic novel panel, heavy black shadows, moody light, no people. noir pulp paperback style"
+loras = { krea2_noir_pulp_paperback = 0.8 }

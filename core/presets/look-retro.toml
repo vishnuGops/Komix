@@ -1,0 +1,6 @@
+# Krea 2: mid-century paperback illustration. Warm and nostalgic.
+
+[style]
+prompt = "Semi-realistic painted graphic novel panel, mid-century illustration, warm light, realistic human proportions and facial anatomy, natural detailed expressive face. warm retro realist style"
+scene_prompt = "Semi-realistic painted graphic novel panel, mid-century illustration, warm light, no people. warm retro realist style"
+loras = { krea2_warm_retro_realist = 0.8 }

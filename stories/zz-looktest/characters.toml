@@ -1,0 +1,6 @@
+[mara]
+look = "Mara, a woman in her fifties with a lined face, brown skin and short grey hair"
+outfits.default = "a mustard yellow raincoat"
+[theo]
+look = "Theo, a thin young man with pale freckled skin and messy black hair"
+outfits.default = "a dark blue sweater"

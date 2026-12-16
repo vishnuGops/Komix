@@ -1,0 +1,20 @@
+{
+ "prompt": "Head and shoulders portrait of a mysterious masked storyteller facing the viewer, deep black hood, the face is a smooth mask folded like origami from a colorful comic book page with ink drawings of waves and stars on it, two glowing cyan eyes shining through narrow eye slits, hot pink rim light on one side and electric cyan light on the other, plain near-black background. Graphic novel emblem illustration, centered symmetrical composition, strong simple silhouette, thick confident ink outlines, solid black shadows, flat bold saturated colors, dramatic rim lighting, intricate ink detail. bold pop comic style <lora:krea2_bold_pop_comic:0.8>",
+ "negative_prompt": "",
+ "width": 1024,
+ "height": 1024,
+ "seed": 3000,
+ "steps": 8,
+ "cfg_scale": 1,
+ "sampler_name": "Euler",
+ "scheduler": "Simple",
+ "save_images": false,
+ "override_settings_restore_afterwards": false,
+ "override_settings": {
+  "sd_model_checkpoint": "krea2_turbo_nvfp4.safetensors",
+  "forge_additional_modules": [
+   "C:\\Users\\vishv\\Desktop\\Code\\sd-webui-forge-neo\\models\\VAE\\qwen_image_vae.safetensors",
+   "C:\\Users\\vishv\\Desktop\\Code\\sd-webui-forge-neo\\models\\text_encoder\\qwen3vl_4b_fp8_scaled.safetensors"
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+.venv/
+.runtime/
+__pycache__/
+# Generated, rebuildable with `comix gen` / `comix export`
+stories/*/output/

@@ -1,0 +1,37 @@
+# Recurring places and things.
+
+[vell]
+look = "a fantasy canal city of crooked leaning stone and timber towers joined by plank bridges and laundry lines"
+
+[spire]
+look = "the Spire, a very tall slender stone lighthouse tower crowned with brass machinery and a glass dome"
+
+[box]
+look = "a hatbox-sized square black iron box wrapped in chain"
+
+[client]
+look = "a tall figure in a heavy dark hooded cloak, the face completely hidden in black shadow"
+
+[gullers]
+look = "ragged scavengers in white gull-feather bird masks with long yellow beaks and patched oilskin coats"
+
+[wardens]
+look = "guards in long navy coats with round brass badges"
+
+[chamber]
+look = "a round brass-walled engine chamber at the top of a tower, with tall open arches to the night sky"
+
+[engine]
+look = "a huge brass machine of pipes and gears with a big round clear glass water tank at its heart"
+
+[gate]
+look = "a colossal ancient underwater stone arch carved with strange symbols, with two enormous closed stone doors"
+
+[maw]
+look = "a gigantic ancient reptilian eye as big as a house, its pale grey-green iris covered in fine cracks and filling the whole eye, a tall thin vertical black slit pupil, ringed by rough black scaly skin"
+
+[folk]
+look = "townspeople in old-fashioned patched linen shirts, shawls, long skirts, waistcoats and caps"
+
+[tendrils]
+look = "gigantic black root-like tendrils"

@@ -1,0 +1,45 @@
+# What each font is good for, shown in styles.html. Add a line here when adding a font.
+
+[speech]
+"BalsamiqSans-Bold.ttf" = "Clear modern comic lettering. Has an italic."
+"ComicNeue-Bold.ttf" = "The house font: friendly and tidy. Has an italic."
+"Kalam-Bold.ttf" = "Lively slanted pen. Adventurers, quick talkers."
+"CaveatBrush-Regular.ttf" = "Rough brush. Monsters, whispers, unease."
+"PatrickHand-Regular.ttf" = "Neat thin handwriting. Letters, notes, children."
+"WalterTurncoat-Regular.ttf" = "Wobbly thin caps. Old or eccentric voices."
+
+[captions]
+"AlegreyaSans-Bold.ttf" = "Plain and very readable. Has an italic."
+"CourierPrime-Bold.ttf" = "Clean typewriter. Case files, reports. Has an italic."
+"SpecialElite-Regular.ttf" = "Worn typewriter. Old secrets."
+"IMFeENsc28P.ttf" = "Old printed book in small capitals. History, fables."
+"ShareTechMono-Regular.ttf" = "Computer terminal. Robots, ships, AI voices."
+
+["sound effects"]
+"Bangers-Regular.ttf" = "Classic comic-book boom. The house font."
+"Anton-Regular.ttf" = "Tall and heavy. Impacts in serious stories."
+"LuckiestGuy-Regular.ttf" = "Chunky and playful."
+"BowlbyOne-Regular.ttf" = "Wide and massive. Machines, explosions."
+"Knewave-Regular.ttf" = "Fast wet brush. Waves, swipes, wind."
+"PermanentMarker-Regular.ttf" = "Scrawled marker. Grit, graffiti."
+"RubikWetPaint-Regular.ttf" = "Dripping. Slime and blood."
+"RockSalt-Regular.ttf" = "Scratchy scrawl. Scrapes, shivers, frantic notes."
+"SedgwickAveDisplay-Regular.ttf" = "Street tag. Skids, city noise."
+
+[titles]
+"CinzelDecorative-Black.ttf" = "Ornate Roman capitals. Myth, fantasy. The house font."
+"BebasNeue-Regular.ttf" = "Film-poster capitals. Modern drama."
+"Limelight-Regular.ttf" = "Art deco. Noir, theatre, the 1920s."
+"PlayfairDisplaySC-Black.ttf" = "Elegant book serif. Literary, romance."
+"AbrilFatface-Regular.ttf" = "Bold magazine serif. Stylish drama."
+"Creepster-Regular.ttf" = "B-movie horror."
+"Rye-Regular.ttf" = "Western poster."
+"PirataOne-Regular.ttf" = "Blackletter. Pirates, gothic."
+"BlackOpsOne-Regular.ttf" = "Military stencil. Science fiction, action."
+"Staatliches-Regular.ttf" = "Compact poster capitals. Crime, documentary."
+
+[italics]
+"BalsamiqSans-BoldItalic.ttf" = "Used for *starred* words with Balsamiq Sans."
+"ComicNeue-BoldItalic.ttf" = "Used for *starred* words with Comic Neue."
+"AlegreyaSans-BoldItalic.ttf" = "Used for *starred* words with Alegreya Sans."
+"CourierPrime-BoldItalic.ttf" = "Used for *starred* words with Courier Prime."

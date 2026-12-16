@@ -1,0 +1,21 @@
+# This story's overrides. Anything left out comes from core/config.toml.
+# Uncomment what you need. An episode can override further with [settings.*] in its script.
+
+# presets = ["look-oil", "letters-classic"]   # ready-made looks and lettering, see core/presets. Keep this line above every [section].
+
+# [forge]
+# checkpoint = "krea2_turbo_nvfp4.safetensors"
+
+# [sampling]
+# seed = 1000
+# candidates = 2
+# megapixels = 0.86
+
+# [style]             # replaces the shared look
+# prompt = "..."
+# scene_prompt = "..."  # same look, for panels without people
+# loras = { krea2_graphic_novel_earthy_ink = 0.6 }
+
+# [page]
+# format = "portrait"   # portrait 4:5, tall 3:4, square, story 9:16
+# background = "#ffffff"

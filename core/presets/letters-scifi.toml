@@ -1,0 +1,8 @@
+# Science fiction: terminal captions, stencil titles.
+
+[lettering]
+font = "BalsamiqSans-Bold.ttf"
+emphasis_font = "BalsamiqSans-BoldItalic.ttf"
+caption_font = "ShareTechMono-Regular.ttf"
+title_font = "BlackOpsOne-Regular.ttf"
+sfx_font = "BowlbyOne-Regular.ttf"

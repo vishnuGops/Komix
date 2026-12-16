@@ -1,0 +1,9 @@
+# Write {iris} in a panel prompt and this description is inserted word for word,
+# which is what keeps a character looking the same. {iris:coat} picks another outfit.
+# Simple, distinctive designs stay consistent; tiny details do not.
+# Optional, per character: loras = { my_character_lora = 0.8 }
+
+[iris]
+look = "Iris, a woman in her late twenties with a round face, light brown skin, short curly auburn hair and round gold glasses"
+outfits.default = "a dark green cardigan over a white shirt"
+outfits.coat = "a long red wool coat with a black scarf"

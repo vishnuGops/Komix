@@ -1,0 +1,4 @@
+# Recurring places, used like characters: {shop}. Names must differ from character names.
+
+[shop]
+look = "a cramped old clock repair shop at night, walls covered in antique clocks, warm brass desk lamp, dark wood shelves"

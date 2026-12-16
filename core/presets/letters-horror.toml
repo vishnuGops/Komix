@@ -1,0 +1,8 @@
+# Horror: rough brush speech, dripping effects.
+
+[lettering]
+font = "CaveatBrush-Regular.ttf"
+emphasis_font = "PermanentMarker-Regular.ttf"
+caption_font = "SpecialElite-Regular.ttf"
+title_font = "Creepster-Regular.ttf"
+sfx_font = "RubikWetPaint-Regular.ttf"

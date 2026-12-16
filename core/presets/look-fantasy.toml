@@ -1,0 +1,6 @@
+# Krea 2: inked fantasy comic in teal and orange.
+
+[style]
+prompt = "Semi-realistic fantasy graphic novel panel, confident ink linework, atmospheric depth, realistic human proportions and facial anatomy, natural detailed expressive face. teal orange fantasy comic style"
+scene_prompt = "Semi-realistic fantasy graphic novel panel, confident ink linework, atmospheric depth, no people. teal orange fantasy comic style"
+loras = { krea2_teal_orange_fantasy_comic = 0.8 }

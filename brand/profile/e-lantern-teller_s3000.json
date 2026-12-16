@@ -1,0 +1,20 @@
+{
+ "prompt": "Head and shoulders portrait of an ancient storyteller facing the viewer, weathered porcelain mask painted with fine gold lines and a calm knowing smile, two glowing teal eyes, heavy dark hood made of layered torn book pages, warm golden light from below and teal light from behind, plain black background. Semi-realistic graphic novel emblem illustration, centered composition, strong simple silhouette, confident ink linework, heavy black shadows, cinematic glowing light, intricate detail. graphic novel earthy ink style <lora:krea2_graphic_novel_earthy_ink:0.5>",
+ "negative_prompt": "",
+ "width": 1024,
+ "height": 1024,
+ "seed": 3000,
+ "steps": 8,
+ "cfg_scale": 1,
+ "sampler_name": "Euler",
+ "scheduler": "Simple",
+ "save_images": false,
+ "override_settings_restore_afterwards": false,
+ "override_settings": {
+  "sd_model_checkpoint": "krea2_turbo_nvfp4.safetensors",
+  "forge_additional_modules": [
+   "C:\\Users\\vishv\\Desktop\\Code\\sd-webui-forge-neo\\models\\VAE\\qwen_image_vae.safetensors",
+   "C:\\Users\\vishv\\Desktop\\Code\\sd-webui-forge-neo\\models\\text_encoder\\qwen3vl_4b_fp8_scaled.safetensors"
+  ]
+ }
+}

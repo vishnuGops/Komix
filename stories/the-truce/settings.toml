@@ -1,0 +1,15 @@
+# The Truce: bold pop colours instead of the muted house style.
+
+[sampling]
+seed = 2000
+
+[style]
+prompt = "Underwater graphic novel panel, expressive animal characters with believable fish anatomy, no humans, thick confident ink outlines, solid black shadows, flat bold saturated colors, vivid hot pink, orange, violet and electric blue, dramatic lighting. bold pop comic style"
+scene_prompt = "Underwater graphic novel panel, no humans, thick confident ink outlines, solid black shadows, flat bold saturated colors, vivid hot pink, orange, violet and electric blue, dramatic lighting. bold pop comic style"
+loras = { krea2_bold_pop_comic = 0.9 }
+
+[page]
+background = "#0b0b14"   # near-black gutters make the colours glow
+
+[lettering]
+caption_fill = "#ffe14d"

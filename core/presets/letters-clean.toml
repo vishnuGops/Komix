@@ -1,0 +1,8 @@
+# Modern graphic novel: clear hand lettering, plain captions. Suits semi-realistic art.
+
+[lettering]
+font = "BalsamiqSans-Bold.ttf"
+emphasis_font = "BalsamiqSans-BoldItalic.ttf"
+caption_font = "AlegreyaSans-Bold.ttf"
+title_font = "BebasNeue-Regular.ttf"
+sfx_font = "Anton-Regular.ttf"

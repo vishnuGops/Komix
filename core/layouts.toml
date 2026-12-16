@@ -1,0 +1,39 @@
+# Page layouts shown in styles.html. rows = panels in each row, top to bottom; heights = relative row heights.
+
+[cover]
+note = "One picture to the edges, with the title on it. Slide 1."
+rows = [1]
+heights = [1]
+extra = "margin = 0\nborder = false"
+[splash]
+note = "One framed picture. A reveal or an entrance."
+rows = [1]
+heights = [1]
+[two-beats]
+note = "Big moment, then the reply."
+rows = [1, 1]
+heights = [1.35, 1]
+[slow-reveal]
+note = "A thin strip of tension, then the payoff."
+rows = [1, 1]
+heights = [1, 1.8]
+[three-strips]
+note = "Three wide shots. Travel, time passing, calm."
+rows = [1, 1, 1]
+heights = [1, 1.2, 0.8]
+[wide-then-pair]
+note = "Set the scene, then two close-ups."
+rows = [1, 2]
+heights = [1.15, 1]
+[story-beat]
+note = "The everyday page: scene, exchange, reaction."
+rows = [1, 2, 1]
+heights = [1, 1.05, 0.9]
+[fast-start]
+note = "Two quick shots, then it opens up."
+rows = [2, 1, 1]
+heights = [0.95, 1.2, 0.85]
+[four-grid]
+note = "Four equal shots. Fast action or comic timing."
+rows = [2, 2]
+heights = [1, 1]

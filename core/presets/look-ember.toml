@@ -1,0 +1,6 @@
+# Krea 2: modern graphic novel with strong low sunlight.
+
+[style]
+prompt = "Semi-realistic modern graphic novel panel, fine linework, strong directional light, realistic human proportions and facial anatomy, natural detailed expressive face. sunlit ember graphic novel style"
+scene_prompt = "Semi-realistic modern graphic novel panel, fine linework, strong directional light, no people. sunlit ember graphic novel style"
+loras = { krea2_sunlit_ember_graphic_novel = 0.8 }

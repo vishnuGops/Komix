@@ -1,0 +1,6 @@
+# Krea 2: loose, bright painted daylight.
+
+[style]
+prompt = "Semi-realistic painted graphic novel panel, visible brushwork, bright clear daylight, realistic human proportions and facial anatomy, natural detailed expressive face. sunlit painterly daylight style"
+scene_prompt = "Semi-realistic painted graphic novel panel, visible brushwork, bright clear daylight, no people. sunlit painterly daylight style"
+loras = { krea2_sunlit_painterly_daylight = 0.8 }

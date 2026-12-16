@@ -1,0 +1,23 @@
+# {kesh} inserts the description word for word; {kesh:run} picks an outfit.
+# Kesh: red coat. Tam: green sweater. Ebb: the only bright blue. Vane: black and brass. Keep those colours exclusive.
+
+[kesh]
+look = "Kesh, a wiry teenage girl aged 16 with a girlish face, short choppy black pixie-cut hair with long messy bangs, light brown skin, dark brown eyes, long eyelashes, freckles and small gold hoop earrings"
+outfits.default = "a patched rust-red canvas coat over a cream shirt, a coil of rope over one shoulder"
+outfits.run = "a patched knee-length rust-red canvas coat, rolled-up dark trousers, a coil of rope over one shoulder, bare feet with soles wrapped in cloth strips"
+outfits.nocoat = "a loose cream long-sleeved shirt, brown suspenders, rolled-up dark trousers, a coil of rope over one shoulder"
+
+[tam]
+look = "Tam, a small 8-year-old boy with messy black hair, light brown skin and big curious eyes"
+outfits.default = "an oversized moss-green knitted sweater with sleeves too long for his arms, dark trousers"
+
+[ebb]
+look = "a small cat-sized glowing creature shaped like an axolotl, with a translucent bright sea-blue body made of water, feathery gill fronds, very big round pale eyes and a tail of swirling water"
+
+[vane]
+look = "Lady Vane, a tall stern woman in her fifties with silver-streaked black hair tied back, pale skin and high cheekbones"
+outfits.default = "a long high-collared black coat with round brass gauge badges on the chest"
+
+[corvin]
+look = "Corvin, a lean weathered man in his fifties with long grey hair tied back, a short grey beard and scarred hands"
+outfits.default = "a dark brown leather long coat, holding a long wooden pole with an iron hook"

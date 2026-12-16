@@ -1,0 +1,15 @@
+# Z-Image Turbo instead of Krea 2. Apache 2.0 licence.
+
+[forge]
+checkpoint = "z_image_turbo_int8_convrot.safetensors"
+modules = ["VAE/ae.safetensors", "text_encoder/qwen_3_4b_fp8_mixed.safetensors"]
+
+[sampling]
+steps = 9
+scheduler = "Beta"
+shift = 9
+
+[style]
+prompt = "Semi-realistic painted graphic novel panel, realistic human proportions and facial anatomy, natural detailed expressive face, subtle ink linework, painterly brushwork, cinematic lighting."
+scene_prompt = "Semi-realistic painted graphic novel panel with no people, subtle ink linework, painterly brushwork, cinematic lighting."
+loras = {}        # Krea 2 LoRAs do not work on this model

@@ -1,0 +1,6 @@
+# Krea 2: muted, misty storybook for adults.
+
+[style]
+prompt = "Semi-realistic painted graphic novel panel, muted colors, quiet misty mood, realistic human proportions and facial anatomy, natural detailed expressive face. moody painterly storybook style"
+scene_prompt = "Semi-realistic painted graphic novel panel, muted colors, quiet misty mood, no people. moody painterly storybook style"
+loras = { krea2_moody_painterly_storybook = 0.8 }

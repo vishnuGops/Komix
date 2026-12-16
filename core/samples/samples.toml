@@ -1,0 +1,16 @@
+# Where each look's sample picture (core/samples/<look>.jpg) comes from, shown in styles.html.
+# After testing a look here, replace its picture and set tested = true.
+
+house = { credit = "Panel from Tidebound", tested = true }
+look-pop = { credit = "Panel from The Truce", tested = true }
+look-storybook = { credit = "Panel from See You in Spring", tested = true }
+look-oil = { credit = "Style maker's sample", tested = false }
+look-retro = { credit = "Style maker's sample", tested = false }
+look-ember = { credit = "Style maker's sample", tested = false }
+look-noir = { credit = "Style maker's sample", tested = false }
+look-fantasy = { credit = "Style maker's sample", tested = false }
+look-daylight = { credit = "Style maker's sample", tested = false }
+look-gloom = { credit = "Style maker's sample", tested = false }
+look-film = { credit = "Style maker's sample", tested = false }
+look-zimage = { credit = "Model maker's samples, mostly photos", tested = false }
+look-klein = { credit = "Model maker's samples, many styles", tested = false }

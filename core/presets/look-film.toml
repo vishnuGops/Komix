@@ -1,0 +1,6 @@
+# Krea 2: closest to live action. Dark fantasy film still.
+
+[style]
+prompt = "Semi-realistic cinematic graphic novel panel, painterly film still, deep shadows, realistic human proportions and facial anatomy, natural detailed expressive face. dark fantasy film style"
+scene_prompt = "Semi-realistic cinematic graphic novel panel, painterly film still, deep shadows, no people. dark fantasy film style"
+loras = { krea2_dark_fantasy_film = 0.7 }

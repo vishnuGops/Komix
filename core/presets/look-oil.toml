@@ -1,0 +1,6 @@
+# Krea 2: classical oil painting. Rich, warm, timeless.
+
+[style]
+prompt = "Semi-realistic painted graphic novel panel, soft painterly rendering, luminous natural light, realistic human proportions and facial anatomy, natural detailed expressive face. luminous realist oil style"
+scene_prompt = "Semi-realistic painted graphic novel panel, soft painterly rendering, luminous natural light, no people. luminous realist oil style"
+loras = { krea2_luminous_realist_oil = 0.8 }

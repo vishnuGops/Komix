@@ -1,0 +1,6 @@
+# Krea 2: loud pop comic. Flat saturated colours, thick ink, solid black. The Truce's look.
+
+[style]
+prompt = "Graphic novel panel, thick confident ink outlines, solid black shadows, flat bold saturated colors, vivid hot pink, orange, violet and electric blue, dramatic lighting. bold pop comic style"
+scene_prompt = "Graphic novel panel with no people, thick confident ink outlines, solid black shadows, flat bold saturated colors, vivid hot pink, orange, violet and electric blue, dramatic lighting. bold pop comic style"
+loras = { krea2_bold_pop_comic = 0.9 }

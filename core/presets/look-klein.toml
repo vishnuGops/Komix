@@ -1,0 +1,14 @@
+# FLUX.2 Klein 4B instead of Krea 2. Apache 2.0 licence. The fastest: good for drafts.
+
+[forge]
+checkpoint = "flux-2-klein-4b-fp8.safetensors"
+modules = ["VAE/flux2-vae.safetensors", "text_encoder/qwen_3_4b_fp8_mixed.safetensors"]
+
+[sampling]
+steps = 4
+scheduler = "Beta"
+
+[style]
+prompt = "Semi-realistic painted graphic novel panel, realistic human proportions and facial anatomy, natural detailed expressive face, subtle ink linework, painterly brushwork, cinematic lighting."
+scene_prompt = "Semi-realistic painted graphic novel panel with no people, subtle ink linework, painterly brushwork, cinematic lighting."
+loras = {}        # Krea 2 LoRAs do not work on this model
